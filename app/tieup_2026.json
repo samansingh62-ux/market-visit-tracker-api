@@ -1,0 +1,4102 @@
+{
+ "name": "3 Months Tie-up Scheme 2026",
+ "start": "2026-09-01",
+ "end": "2026-11-30",
+ "base_note": "Base = average monthly units Apr-Jul 2026 (excl. Y05)",
+ "retailers": [
+  {
+   "code": "NER00212314",
+   "name": "Tahmina Electicals & Electronics (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 23.5,
+   "targets": {
+    "2026-09": {
+     "units": 28,
+     "value": 746086
+    },
+    "2026-10": {
+     "units": 31,
+     "value": 830852
+    },
+    "2026-11": {
+     "units": 24,
+     "value": 651464
+    }
+   }
+  },
+  {
+   "code": "NER00212317",
+   "name": "Maa Electronic & Mobile Point (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 32.0,
+   "targets": {
+    "2026-09": {
+     "units": 27,
+     "value": 861927
+    },
+    "2026-10": {
+     "units": 29,
+     "value": 959855
+    },
+    "2026-11": {
+     "units": 23,
+     "value": 752614
+    }
+   }
+  },
+  {
+   "code": "NER00245678",
+   "name": "Tech City (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 30.25,
+   "targets": {
+    "2026-09": {
+     "units": 30,
+     "value": 809622
+    },
+    "2026-10": {
+     "units": 32,
+     "value": 901607
+    },
+    "2026-11": {
+     "units": 25,
+     "value": 706942
+    }
+   }
+  },
+  {
+   "code": "NER176644",
+   "name": "Western Point (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Platinum",
+   "base_units": 48.25,
+   "targets": {
+    "2026-09": {
+     "units": 57,
+     "value": 1708944
+    },
+    "2026-10": {
+     "units": 62,
+     "value": 1903104
+    },
+    "2026-11": {
+     "units": 48,
+     "value": 1492208
+    }
+   }
+  },
+  {
+   "code": "NER176966",
+   "name": "J H Electronic And Mobile Point-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Platinum",
+   "base_units": 42.5,
+   "targets": {
+    "2026-09": {
+     "units": 55,
+     "value": 1323133
+    },
+    "2026-10": {
+     "units": 60,
+     "value": 1473460
+    },
+    "2026-11": {
+     "units": 47,
+     "value": 1155328
+    }
+   }
+  },
+  {
+   "code": "NER177028",
+   "name": "Eastern Electro Vision(Mirza) (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Platinum",
+   "base_units": 64.25,
+   "targets": {
+    "2026-09": {
+     "units": 80,
+     "value": 2378109
+    },
+    "2026-10": {
+     "units": 87,
+     "value": 2648296
+    },
+    "2026-11": {
+     "units": 68,
+     "value": 2076506
+    }
+   }
+  },
+  {
+   "code": "NER177845",
+   "name": "J K S Store (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 28.5,
+   "targets": {
+    "2026-09": {
+     "units": 34,
+     "value": 915830
+    },
+    "2026-10": {
+     "units": 37,
+     "value": 1019881
+    },
+    "2026-11": {
+     "units": 29,
+     "value": 799680
+    }
+   }
+  },
+  {
+   "code": "NER178022",
+   "name": "Zoom Electronics ( Chaygaon ) (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Platinum",
+   "base_units": 52.5,
+   "targets": {
+    "2026-09": {
+     "units": 65,
+     "value": 1802882
+    },
+    "2026-10": {
+     "units": 70,
+     "value": 2007715
+    },
+    "2026-11": {
+     "units": 55,
+     "value": 1574232
+    }
+   }
+  },
+  {
+   "code": "NER178346",
+   "name": "J A Electronics(Goroimari) (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Grand Royal",
+   "base_units": 104.75,
+   "targets": {
+    "2026-09": {
+     "units": 163,
+     "value": 4545204
+    },
+    "2026-10": {
+     "units": 178,
+     "value": 5061604
+    },
+    "2026-11": {
+     "units": 138,
+     "value": 3968761
+    }
+   }
+  },
+  {
+   "code": "NER207537",
+   "name": "JM Mobiles Goroimari (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 25.5,
+   "targets": {
+    "2026-09": {
+     "units": 31,
+     "value": 888928
+    },
+    "2026-10": {
+     "units": 33,
+     "value": 989923
+    },
+    "2026-11": {
+     "units": 26,
+     "value": 776190
+    }
+   }
+  },
+  {
+   "code": "NER00211228",
+   "name": "Raja Steel Furniture (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 35.75,
+   "targets": {
+    "2026-09": {
+     "units": 27,
+     "value": 824172
+    },
+    "2026-10": {
+     "units": 29,
+     "value": 917809
+    },
+    "2026-11": {
+     "units": 23,
+     "value": 719646
+    }
+   }
+  },
+  {
+   "code": "NER00229048",
+   "name": "A2 Electronics (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 23.75,
+   "targets": {
+    "2026-09": {
+     "units": 30,
+     "value": 880025
+    },
+    "2026-10": {
+     "units": 32,
+     "value": 980009
+    },
+    "2026-11": {
+     "units": 25,
+     "value": 768417
+    }
+   }
+  },
+  {
+   "code": "NER00284812",
+   "name": "Oye Mobile (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Royal",
+   "base_units": 113.5,
+   "targets": {
+    "2026-09": {
+     "units": 124,
+     "value": 3872048
+    },
+    "2026-10": {
+     "units": 136,
+     "value": 4311968
+    },
+    "2026-11": {
+     "units": 105,
+     "value": 3380978
+    }
+   }
+  },
+  {
+   "code": "NER176485",
+   "name": "Akansha Enterprise (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Platinum",
+   "base_units": 49.75,
+   "targets": {
+    "2026-09": {
+     "units": 67,
+     "value": 2138757
+    },
+    "2026-10": {
+     "units": 73,
+     "value": 2381750
+    },
+    "2026-11": {
+     "units": 56,
+     "value": 1867510
+    }
+   }
+  },
+  {
+   "code": "NER176894",
+   "name": "Connecting People-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Imperial",
+   "base_units": 412.5,
+   "targets": {
+    "2026-09": {
+     "units": 378,
+     "value": 11841314
+    },
+    "2026-10": {
+     "units": 413,
+     "value": 13186658
+    },
+    "2026-11": {
+     "units": 320,
+     "value": 10339547
+    }
+   }
+  },
+  {
+   "code": "NER177760",
+   "name": "Mobile Junction-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 41.0,
+   "targets": {
+    "2026-09": {
+     "units": 48,
+     "value": 1295489
+    },
+    "2026-10": {
+     "units": 53,
+     "value": 1442675
+    },
+    "2026-11": {
+     "units": 41,
+     "value": 1131189
+    }
+   }
+  },
+  {
+   "code": "NER178428",
+   "name": "R N Enterprises-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 37.25,
+   "targets": {
+    "2026-09": {
+     "units": 50,
+     "value": 1302639
+    },
+    "2026-10": {
+     "units": 55,
+     "value": 1450637
+    },
+    "2026-11": {
+     "units": 43,
+     "value": 1137433
+    }
+   }
+  },
+  {
+   "code": "NER178498",
+   "name": "Lucky Mobile Centre-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 22.75,
+   "targets": {
+    "2026-09": {
+     "units": 32,
+     "value": 852162
+    },
+    "2026-10": {
+     "units": 35,
+     "value": 948979
+    },
+    "2026-11": {
+     "units": 27,
+     "value": 744087
+    }
+   }
+  },
+  {
+   "code": "NER179292",
+   "name": "Taru N Sons-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 38.75,
+   "targets": {
+    "2026-09": {
+     "units": 42,
+     "value": 975831
+    },
+    "2026-10": {
+     "units": 45,
+     "value": 1086699
+    },
+    "2026-11": {
+     "units": 35,
+     "value": 852072
+    }
+   }
+  },
+  {
+   "code": "NER185566",
+   "name": "MB Zone (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 33.5,
+   "targets": {
+    "2026-09": {
+     "units": 35,
+     "value": 1046793
+    },
+    "2026-10": {
+     "units": 38,
+     "value": 1165723
+    },
+    "2026-11": {
+     "units": 30,
+     "value": 914034
+    }
+   }
+  },
+  {
+   "code": "NER176360",
+   "name": "Nitu Brothers-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Royal",
+   "base_units": 79.0,
+   "targets": {
+    "2026-09": {
+     "units": 91,
+     "value": 2821000
+    },
+    "2026-10": {
+     "units": 99,
+     "value": 3069000
+    },
+    "2026-11": {
+     "units": 77,
+     "value": 2387000
+    }
+   }
+  },
+  {
+   "code": "NER176574",
+   "name": "Maitri Traders-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Titanium",
+   "base_units": 57.0,
+   "targets": {
+    "2026-09": {
+     "units": 84,
+     "value": 2617169
+    },
+    "2026-10": {
+     "units": 92,
+     "value": 2914517
+    },
+    "2026-11": {
+     "units": 71,
+     "value": 2285248
+    }
+   }
+  },
+  {
+   "code": "NER177087",
+   "name": "Alibaba-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Grand Royal",
+   "base_units": 179.75,
+   "targets": {
+    "2026-09": {
+     "units": 226,
+     "value": 5893832
+    },
+    "2026-10": {
+     "units": 246,
+     "value": 6563456
+    },
+    "2026-11": {
+     "units": 191,
+     "value": 5146351
+    }
+   }
+  },
+  {
+   "code": "NER177159",
+   "name": "SN Planet (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 32.25,
+   "targets": {
+    "2026-09": {
+     "units": 38,
+     "value": 1099932
+    },
+    "2026-10": {
+     "units": 42,
+     "value": 1224901
+    },
+    "2026-11": {
+     "units": 32,
+     "value": 960434
+    }
+   }
+  },
+  {
+   "code": "NER177686",
+   "name": "Great Eastern Trading Co-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Platinum",
+   "base_units": 48.75,
+   "targets": {
+    "2026-09": {
+     "units": 53,
+     "value": 1650192
+    },
+    "2026-10": {
+     "units": 58,
+     "value": 1837678
+    },
+    "2026-11": {
+     "units": 45,
+     "value": 1440907
+    }
+   }
+  },
+  {
+   "code": "NER179139",
+   "name": "K R Communication-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 45.25,
+   "targets": {
+    "2026-09": {
+     "units": 44,
+     "value": 1164792
+    },
+    "2026-10": {
+     "units": 47,
+     "value": 1297129
+    },
+    "2026-11": {
+     "units": 37,
+     "value": 1017068
+    }
+   }
+  },
+  {
+   "code": "NER00263144",
+   "name": "Emmanuel Electronics (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 23.25,
+   "targets": {
+    "2026-09": {
+     "units": 26,
+     "value": 705860
+    },
+    "2026-10": {
+     "units": 28,
+     "value": 786056
+    },
+    "2026-11": {
+     "units": 22,
+     "value": 616340
+    }
+   }
+  },
+  {
+   "code": "NER176257",
+   "name": "Ritesh Mobile Shop-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 24.25,
+   "targets": {
+    "2026-09": {
+     "units": 22,
+     "value": 608004
+    },
+    "2026-10": {
+     "units": 24,
+     "value": 677082
+    },
+    "2026-11": {
+     "units": 18,
+     "value": 530894
+    }
+   }
+  },
+  {
+   "code": "NER177392",
+   "name": "Sudip Time n Sound Centre-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 30.75,
+   "targets": {
+    "2026-09": {
+     "units": 22,
+     "value": 696907
+    },
+    "2026-10": {
+     "units": 24,
+     "value": 776085
+    },
+    "2026-11": {
+     "units": 19,
+     "value": 608522
+    }
+   }
+  },
+  {
+   "code": "NER179212",
+   "name": "Friends Communication(Lokrah)-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 28.0,
+   "targets": {
+    "2026-09": {
+     "units": 26,
+     "value": 618564
+    },
+    "2026-10": {
+     "units": 28,
+     "value": 688842
+    },
+    "2026-11": {
+     "units": 22,
+     "value": 540115
+    }
+   }
+  },
+  {
+   "code": "NER177167",
+   "name": "Uniflame Equipment (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 32.25,
+   "targets": {
+    "2026-09": {
+     "units": 36,
+     "value": 1086894
+    },
+    "2026-10": {
+     "units": 39,
+     "value": 1210381
+    },
+    "2026-11": {
+     "units": 31,
+     "value": 949049
+    }
+   }
+  },
+  {
+   "code": "NER177420",
+   "name": "J M Electronic-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Grand Royal",
+   "base_units": 139.5,
+   "targets": {
+    "2026-09": {
+     "units": 143,
+     "value": 6174996
+    },
+    "2026-10": {
+     "units": 156,
+     "value": 6876564
+    },
+    "2026-11": {
+     "units": 121,
+     "value": 5391856
+    }
+   }
+  },
+  {
+   "code": "NER177798",
+   "name": "Datamation Service-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Imperial",
+   "base_units": 451.0,
+   "targets": {
+    "2026-09": {
+     "units": 512,
+     "value": 15126701
+    },
+    "2026-10": {
+     "units": 559,
+     "value": 16845311
+    },
+    "2026-11": {
+     "units": 434,
+     "value": 13208267
+    }
+   }
+  },
+  {
+   "code": "NER178610",
+   "name": "Multi Corner-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Platinum",
+   "base_units": 23.75,
+   "targets": {
+    "2026-09": {
+     "units": 20,
+     "value": 570403
+    },
+    "2026-10": {
+     "units": 21,
+     "value": 635209
+    },
+    "2026-11": {
+     "units": 17,
+     "value": 498062
+    }
+   }
+  },
+  {
+   "code": "NER178830",
+   "name": "Spectrum Trade Comm Centre-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Platinum",
+   "base_units": 58.25,
+   "targets": {
+    "2026-09": {
+     "units": 59,
+     "value": 1603472
+    },
+    "2026-10": {
+     "units": 65,
+     "value": 1785650
+    },
+    "2026-11": {
+     "units": 50,
+     "value": 1400113
+    }
+   }
+  },
+  {
+   "code": "NER00223382",
+   "name": "Digital Arena-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 26.0,
+   "targets": {
+    "2026-09": {
+     "units": 18,
+     "value": 571244
+    },
+    "2026-10": {
+     "units": 20,
+     "value": 636146
+    },
+    "2026-11": {
+     "units": 15,
+     "value": 498796
+    }
+   }
+  },
+  {
+   "code": "NER00284766",
+   "name": "Tanveer Mobile City (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Platinum",
+   "base_units": 91.75,
+   "targets": {
+    "2026-09": {
+     "units": 58,
+     "value": 1757990
+    },
+    "2026-10": {
+     "units": 64,
+     "value": 1957723
+    },
+    "2026-11": {
+     "units": 49,
+     "value": 1535034
+    }
+   }
+  },
+  {
+   "code": "NER176756",
+   "name": "Gaurav Electronics -Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Platinum",
+   "base_units": 69.75,
+   "targets": {
+    "2026-09": {
+     "units": 82,
+     "value": 1848830
+    },
+    "2026-10": {
+     "units": 89,
+     "value": 2058884
+    },
+    "2026-11": {
+     "units": 69,
+     "value": 1614353
+    }
+   }
+  },
+  {
+   "code": "NER178153",
+   "name": "Shri Bhawani Enterprise-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Royal",
+   "base_units": 169.75,
+   "targets": {
+    "2026-09": {
+     "units": 142,
+     "value": 3612601
+    },
+    "2026-10": {
+     "units": 154,
+     "value": 4023044
+    },
+    "2026-11": {
+     "units": 120,
+     "value": 3154435
+    }
+   }
+  },
+  {
+   "code": "NER178385",
+   "name": "Bharali Brothers (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 25.0,
+   "targets": {
+    "2026-09": {
+     "units": 19,
+     "value": 539799
+    },
+    "2026-10": {
+     "units": 20,
+     "value": 601127
+    },
+    "2026-11": {
+     "units": 16,
+     "value": 471339
+    }
+   }
+  },
+  {
+   "code": "NER178410",
+   "name": "AK Mobile Point-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Platinum",
+   "base_units": 24.75,
+   "targets": {
+    "2026-09": {
+     "units": 48,
+     "value": 1310377
+    },
+    "2026-10": {
+     "units": 53,
+     "value": 1459255
+    },
+    "2026-11": {
+     "units": 41,
+     "value": 1144190
+    }
+   }
+  },
+  {
+   "code": "NER178472",
+   "name": "Bela Watch Co-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 40.25,
+   "targets": {
+    "2026-09": {
+     "units": 36,
+     "value": 886198
+    },
+    "2026-10": {
+     "units": 39,
+     "value": 986883
+    },
+    "2026-11": {
+     "units": 31,
+     "value": 773807
+    }
+   }
+  },
+  {
+   "code": "NER178716",
+   "name": "New Bela Watch-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Grand Royal",
+   "base_units": 145.0,
+   "targets": {
+    "2026-09": {
+     "units": 184,
+     "value": 5771425
+    },
+    "2026-10": {
+     "units": 200,
+     "value": 6427142
+    },
+    "2026-11": {
+     "units": 155,
+     "value": 5039468
+    }
+   }
+  },
+  {
+   "code": "NER178784",
+   "name": "Web Net-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Royal",
+   "base_units": 165.75,
+   "targets": {
+    "2026-09": {
+     "units": 183,
+     "value": 5412639
+    },
+    "2026-10": {
+     "units": 199,
+     "value": 6027592
+    },
+    "2026-11": {
+     "units": 155,
+     "value": 4726184
+    }
+   }
+  },
+  {
+   "code": "NER178844",
+   "name": "Music Den-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Imperial",
+   "base_units": 326.0,
+   "targets": {
+    "2026-09": {
+     "units": 328,
+     "value": 11324222
+    },
+    "2026-10": {
+     "units": 357,
+     "value": 12610816
+    },
+    "2026-11": {
+     "units": 277,
+     "value": 9888034
+    }
+   }
+  },
+  {
+   "code": "NER179145",
+   "name": "Cellocity Zone-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 23.25,
+   "targets": {
+    "2026-09": {
+     "units": 28,
+     "value": 763834
+    },
+    "2026-10": {
+     "units": 30,
+     "value": 850616
+    },
+    "2026-11": {
+     "units": 24,
+     "value": 666961
+    }
+   }
+  },
+  {
+   "code": "NER00243942",
+   "name": "Mobi Flash (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 66.75,
+   "targets": {
+    "2026-09": {
+     "units": 49,
+     "value": 1514067
+    },
+    "2026-10": {
+     "units": 53,
+     "value": 1686087
+    },
+    "2026-11": {
+     "units": 41,
+     "value": 1322047
+    }
+   }
+  },
+  {
+   "code": "NER176243",
+   "name": "Moni Mobile Rep Centre-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Imperial",
+   "base_units": 324.25,
+   "targets": {
+    "2026-09": {
+     "units": 419,
+     "value": 11513227
+    },
+    "2026-10": {
+     "units": 457,
+     "value": 12821295
+    },
+    "2026-11": {
+     "units": 355,
+     "value": 10053069
+    }
+   }
+  },
+  {
+   "code": "NER176385",
+   "name": "Connecting World(Sil)-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 36.75,
+   "targets": {
+    "2026-09": {
+     "units": 51,
+     "value": 1595754
+    },
+    "2026-10": {
+     "units": 55,
+     "value": 1777055
+    },
+    "2026-11": {
+     "units": 43,
+     "value": 1393374
+    }
+   }
+  },
+  {
+   "code": "NER176665",
+   "name": "Smart Mobile-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 47.75,
+   "targets": {
+    "2026-09": {
+     "units": 71,
+     "value": 2048175
+    },
+    "2026-10": {
+     "units": 77,
+     "value": 2280877
+    },
+    "2026-11": {
+     "units": 60,
+     "value": 1788417
+    }
+   }
+  },
+  {
+   "code": "NER177670",
+   "name": "Mobile Wale-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 39.0,
+   "targets": {
+    "2026-09": {
+     "units": 62,
+     "value": 1732159
+    },
+    "2026-10": {
+     "units": 67,
+     "value": 1928958
+    },
+    "2026-11": {
+     "units": 52,
+     "value": 1512479
+    }
+   }
+  },
+  {
+   "code": "NER177434",
+   "name": "Boyz Mobile-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Digital Infotech",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 31.25,
+   "targets": {
+    "2026-09": {
+     "units": 41,
+     "value": 978848
+    },
+    "2026-10": {
+     "units": 44,
+     "value": 1090060
+    },
+    "2026-11": {
+     "units": 34,
+     "value": 854707
+    }
+   }
+  },
+  {
+   "code": "NER177990",
+   "name": "Shiwang Electronics-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Digital Infotech",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 44.0,
+   "targets": {
+    "2026-09": {
+     "units": 54,
+     "value": 1249380
+    },
+    "2026-10": {
+     "units": 59,
+     "value": 1391328
+    },
+    "2026-11": {
+     "units": 46,
+     "value": 1090928
+    }
+   }
+  },
+  {
+   "code": "NER00281905",
+   "name": "Galaxy Mobile (Silchar) (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Titanium",
+   "base_units": 70.75,
+   "targets": {
+    "2026-09": {
+     "units": 79,
+     "value": 2196986
+    },
+    "2026-10": {
+     "units": 87,
+     "value": 2446595
+    },
+    "2026-11": {
+     "units": 67,
+     "value": 1918354
+    }
+   }
+  },
+  {
+   "code": "NER00293235",
+   "name": "Salamiya Enterprise (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 53.25,
+   "targets": {
+    "2026-09": {
+     "units": 61,
+     "value": 1547552
+    },
+    "2026-10": {
+     "units": 66,
+     "value": 1723377
+    },
+    "2026-11": {
+     "units": 51,
+     "value": 1351285
+    }
+   }
+  },
+  {
+   "code": "NER176576",
+   "name": "MMC-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Titanium",
+   "base_units": 52.75,
+   "targets": {
+    "2026-09": {
+     "units": 95,
+     "value": 2876343
+    },
+    "2026-10": {
+     "units": 104,
+     "value": 3203136
+    },
+    "2026-11": {
+     "units": 81,
+     "value": 2511552
+    }
+   }
+  },
+  {
+   "code": "NER176808",
+   "name": "Time Sound Center-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Imperial",
+   "base_units": 240.0,
+   "targets": {
+    "2026-09": {
+     "units": 415,
+     "value": 9456925
+    },
+    "2026-10": {
+     "units": 453,
+     "value": 10531368
+    },
+    "2026-11": {
+     "units": 352,
+     "value": 8257557
+    }
+   }
+  },
+  {
+   "code": "NER177173",
+   "name": "Universal Suppliers (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 25.5,
+   "targets": {
+    "2026-09": {
+     "units": 36,
+     "value": 880913
+    },
+    "2026-10": {
+     "units": 40,
+     "value": 980997
+    },
+    "2026-11": {
+     "units": 31,
+     "value": 769191
+    }
+   }
+  },
+  {
+   "code": "NER177195",
+   "name": "Mamon Mobile And Electronic (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 87.75,
+   "targets": {
+    "2026-09": {
+     "units": 99,
+     "value": 2522228
+    },
+    "2026-10": {
+     "units": 108,
+     "value": 2808789
+    },
+    "2026-11": {
+     "units": 84,
+     "value": 2202348
+    }
+   }
+  },
+  {
+   "code": "NER177452",
+   "name": "Moon Light-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 49.25,
+   "targets": {
+    "2026-09": {
+     "units": 68,
+     "value": 1835336
+    },
+    "2026-10": {
+     "units": 74,
+     "value": 2043856
+    },
+    "2026-11": {
+     "units": 57,
+     "value": 1602571
+    }
+   }
+  },
+  {
+   "code": "NER178559",
+   "name": "Ijaj Mobile And Electronics (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 45.5,
+   "targets": {
+    "2026-09": {
+     "units": 84,
+     "value": 2012218
+    },
+    "2026-10": {
+     "units": 92,
+     "value": 2240835
+    },
+    "2026-11": {
+     "units": 71,
+     "value": 1757020
+    }
+   }
+  },
+  {
+   "code": "NER00299970",
+   "name": "Foto Zone (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 44.75,
+   "targets": {
+    "2026-09": {
+     "units": 31,
+     "value": 867889
+    },
+    "2026-10": {
+     "units": 33,
+     "value": 966494
+    },
+    "2026-11": {
+     "units": 26,
+     "value": 757820
+    }
+   }
+  },
+  {
+   "code": "NER176375",
+   "name": "King Mobile (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 48.75,
+   "targets": {
+    "2026-09": {
+     "units": 76,
+     "value": 1835043
+    },
+    "2026-10": {
+     "units": 83,
+     "value": 2043530
+    },
+    "2026-11": {
+     "units": 64,
+     "value": 1602315
+    }
+   }
+  },
+  {
+   "code": "NER177696",
+   "name": "Smart Phone Hub (Kxj) (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 42.5,
+   "targets": {
+    "2026-09": {
+     "units": 39,
+     "value": 1229541
+    },
+    "2026-10": {
+     "units": 43,
+     "value": 1369235
+    },
+    "2026-11": {
+     "units": 33,
+     "value": 1073605
+    }
+   }
+  },
+  {
+   "code": "NER178846",
+   "name": "Computer & Mobile Mart (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 40.0,
+   "targets": {
+    "2026-09": {
+     "units": 51,
+     "value": 1345029
+    },
+    "2026-10": {
+     "units": 55,
+     "value": 1497844
+    },
+    "2026-11": {
+     "units": 43,
+     "value": 1174447
+    }
+   }
+  },
+  {
+   "code": "NER179049",
+   "name": "Mobile Hub(Karimganj) (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Titanium",
+   "base_units": 62.25,
+   "targets": {
+    "2026-09": {
+     "units": 107,
+     "value": 2858198
+    },
+    "2026-10": {
+     "units": 117,
+     "value": 3182930
+    },
+    "2026-11": {
+     "units": 91,
+     "value": 2495709
+    }
+   }
+  },
+  {
+   "code": "NER00268986",
+   "name": "S S Mobile Service (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 26.5,
+   "targets": {
+    "2026-09": {
+     "units": 39,
+     "value": 954644
+    },
+    "2026-10": {
+     "units": 42,
+     "value": 1063105
+    },
+    "2026-11": {
+     "units": 33,
+     "value": 833571
+    }
+   }
+  },
+  {
+   "code": "NER00286202",
+   "name": "The Modern Computer & Travels (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 56.0,
+   "targets": {
+    "2026-09": {
+     "units": 84,
+     "value": 2191179
+    },
+    "2026-10": {
+     "units": 91,
+     "value": 2440129
+    },
+    "2026-11": {
+     "units": 71,
+     "value": 1913285
+    }
+   }
+  },
+  {
+   "code": "NER177325",
+   "name": "Star Mobile(Silchar) (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 25.0,
+   "targets": {
+    "2026-09": {
+     "units": 31,
+     "value": 758275
+    },
+    "2026-10": {
+     "units": 33,
+     "value": 844426
+    },
+    "2026-11": {
+     "units": 26,
+     "value": 662107
+    }
+   }
+  },
+  {
+   "code": "NER177604",
+   "name": "Moulana Mobile Store (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 24.25,
+   "targets": {
+    "2026-09": {
+     "units": 47,
+     "value": 1288946
+    },
+    "2026-10": {
+     "units": 52,
+     "value": 1435389
+    },
+    "2026-11": {
+     "units": 40,
+     "value": 1125477
+    }
+   }
+  },
+  {
+   "code": "NER177859",
+   "name": "Galaxy Mobile (ASMG) (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 29.0,
+   "targets": {
+    "2026-09": {
+     "units": 37,
+     "value": 1013649
+    },
+    "2026-10": {
+     "units": 40,
+     "value": 1128814
+    },
+    "2026-11": {
+     "units": 31,
+     "value": 885094
+    }
+   }
+  },
+  {
+   "code": "NER178114",
+   "name": "Pulok Roy (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 32.25,
+   "targets": {
+    "2026-09": {
+     "units": 31,
+     "value": 805558
+    },
+    "2026-10": {
+     "units": 34,
+     "value": 897081
+    },
+    "2026-11": {
+     "units": 26,
+     "value": 703394
+    }
+   }
+  },
+  {
+   "code": "NER178218",
+   "name": "Lily Mobile (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 62.0,
+   "targets": {
+    "2026-09": {
+     "units": 59,
+     "value": 1480823
+    },
+    "2026-10": {
+     "units": 65,
+     "value": 1649066
+    },
+    "2026-11": {
+     "units": 50,
+     "value": 1293019
+    }
+   }
+  },
+  {
+   "code": "NER180101",
+   "name": "Smart Mobile(Pkt) (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Titanium",
+   "base_units": 90.0,
+   "targets": {
+    "2026-09": {
+     "units": 112,
+     "value": 2965455
+    },
+    "2026-10": {
+     "units": 122,
+     "value": 3302374
+    },
+    "2026-11": {
+     "units": 95,
+     "value": 2589363
+    }
+   }
+  },
+  {
+   "code": "NER187391",
+   "name": "Mobile Place (Karimganj) (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 51.5,
+   "targets": {
+    "2026-09": {
+     "units": 68,
+     "value": 1821164
+    },
+    "2026-10": {
+     "units": 74,
+     "value": 2028074
+    },
+    "2026-11": {
+     "units": 58,
+     "value": 1590196
+    }
+   }
+  },
+  {
+   "code": "NER176515",
+   "name": "Rainbow-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Imperial",
+   "base_units": 214.25,
+   "targets": {
+    "2026-09": {
+     "units": 249,
+     "value": 8820277
+    },
+    "2026-10": {
+     "units": 272,
+     "value": 9822387
+    },
+    "2026-11": {
+     "units": 211,
+     "value": 7701651
+    }
+   }
+  },
+  {
+   "code": "NER177680",
+   "name": "Cell Care (Aiz) (Retailer)",
+   "channel": "GT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Titanium",
+   "base_units": 54.5,
+   "targets": {
+    "2026-09": {
+     "units": 71,
+     "value": 2468135
+    },
+    "2026-10": {
+     "units": 78,
+     "value": 2748550
+    },
+    "2026-11": {
+     "units": 60,
+     "value": 2155115
+    }
+   }
+  },
+  {
+   "code": "NER178363",
+   "name": "Thanchhingi N Sons-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 26.0,
+   "targets": {
+    "2026-09": {
+     "units": 31,
+     "value": 1355391
+    },
+    "2026-10": {
+     "units": 34,
+     "value": 1509382
+    },
+    "2026-11": {
+     "units": 26,
+     "value": 1183494
+    }
+   }
+  },
+  {
+   "code": "NER00227604",
+   "name": "Choudhury Electronics (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 63.75,
+   "targets": {
+    "2026-09": {
+     "units": 67,
+     "value": 1643435
+    },
+    "2026-10": {
+     "units": 73,
+     "value": 1830153
+    },
+    "2026-11": {
+     "units": 57,
+     "value": 1435008
+    }
+   }
+  },
+  {
+   "code": "NER00264759",
+   "name": "Moriom Mobile Store (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 32.5,
+   "targets": {
+    "2026-09": {
+     "units": 71,
+     "value": 1870739
+    },
+    "2026-10": {
+     "units": 78,
+     "value": 2083282
+    },
+    "2026-11": {
+     "units": 60,
+     "value": 1633484
+    }
+   }
+  },
+  {
+   "code": "NER176880",
+   "name": "Afsana Mobile Store (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Imperial",
+   "base_units": 139.5,
+   "targets": {
+    "2026-09": {
+     "units": 458,
+     "value": 12659682
+    },
+    "2026-10": {
+     "units": 500,
+     "value": 14098004
+    },
+    "2026-11": {
+     "units": 388,
+     "value": 11054126
+    }
+   }
+  },
+  {
+   "code": "NER177390",
+   "name": "Rainbow Infotech-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Grand Royal",
+   "base_units": 106.75,
+   "targets": {
+    "2026-09": {
+     "units": 196,
+     "value": 6497056
+    },
+    "2026-10": {
+     "units": 214,
+     "value": 7235215
+    },
+    "2026-11": {
+     "units": 166,
+     "value": 5673071
+    }
+   }
+  },
+  {
+   "code": "NER177927",
+   "name": "Abhins Corner-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 30.5,
+   "targets": {
+    "2026-09": {
+     "units": 43,
+     "value": 1323818
+    },
+    "2026-10": {
+     "units": 47,
+     "value": 1474223
+    },
+    "2026-11": {
+     "units": 37,
+     "value": 1155926
+    }
+   }
+  },
+  {
+   "code": "NER178774",
+   "name": "Cell Phone Hub-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Royal",
+   "base_units": 70.0,
+   "targets": {
+    "2026-09": {
+     "units": 153,
+     "value": 3966579
+    },
+    "2026-10": {
+     "units": 166,
+     "value": 4417239
+    },
+    "2026-11": {
+     "units": 129,
+     "value": 3463520
+    }
+   }
+  },
+  {
+   "code": "NER178918",
+   "name": "Das Communication (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 26.5,
+   "targets": {
+    "2026-09": {
+     "units": 34,
+     "value": 809081
+    },
+    "2026-10": {
+     "units": 37,
+     "value": 901004
+    },
+    "2026-11": {
+     "units": 29,
+     "value": 706470
+    }
+   }
+  },
+  {
+   "code": "NER179409",
+   "name": "Mobile Plus(NE) (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 26.75,
+   "targets": {
+    "2026-09": {
+     "units": 25,
+     "value": 692498
+    },
+    "2026-10": {
+     "units": 27,
+     "value": 771175
+    },
+    "2026-11": {
+     "units": 21,
+     "value": 604672
+    }
+   }
+  },
+  {
+   "code": "NER200756",
+   "name": "Palash Das (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 31.5,
+   "targets": {
+    "2026-09": {
+     "units": 44,
+     "value": 1213910
+    },
+    "2026-10": {
+     "units": 48,
+     "value": 1351827
+    },
+    "2026-11": {
+     "units": 37,
+     "value": 1059956
+    }
+   }
+  },
+  {
+   "code": "NER00246255",
+   "name": "Enosa Enterprise (Retailer)",
+   "channel": "GT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 30.5,
+   "targets": {
+    "2026-09": {
+     "units": 41,
+     "value": 851629
+    },
+    "2026-10": {
+     "units": 45,
+     "value": 948386
+    },
+    "2026-11": {
+     "units": 35,
+     "value": 743621
+    }
+   }
+  },
+  {
+   "code": "NER176295",
+   "name": "Lunglei Mobile Repairing Center-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Royal",
+   "base_units": 82.5,
+   "targets": {
+    "2026-09": {
+     "units": 100,
+     "value": 2835194
+    },
+    "2026-10": {
+     "units": 109,
+     "value": 3157313
+    },
+    "2026-11": {
+     "units": 85,
+     "value": 2475623
+    }
+   }
+  },
+  {
+   "code": "NER176890",
+   "name": "Universal Cells (Retailer)",
+   "channel": "GT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 20.5,
+   "targets": {
+    "2026-09": {
+     "units": 26,
+     "value": 795712
+    },
+    "2026-10": {
+     "units": 28,
+     "value": 886116
+    },
+    "2026-11": {
+     "units": 22,
+     "value": 694796
+    }
+   }
+  },
+  {
+   "code": "NER177584",
+   "name": "Lawmi Mobile Shop-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Titanium",
+   "base_units": 59.25,
+   "targets": {
+    "2026-09": {
+     "units": 92,
+     "value": 2273289
+    },
+    "2026-10": {
+     "units": 100,
+     "value": 2531567
+    },
+    "2026-11": {
+     "units": 78,
+     "value": 1984980
+    }
+   }
+  },
+  {
+   "code": "NER177970",
+   "name": "Angie Mobile House-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 30.0,
+   "targets": {
+    "2026-09": {
+     "units": 36,
+     "value": 1212719
+    },
+    "2026-10": {
+     "units": 39,
+     "value": 1350501
+    },
+    "2026-11": {
+     "units": 30,
+     "value": 1058917
+    }
+   }
+  },
+  {
+   "code": "NER00227177",
+   "name": "Shree Ganesh Mobile Accessories (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 31.0,
+   "targets": {
+    "2026-09": {
+     "units": 28,
+     "value": 1001909
+    },
+    "2026-10": {
+     "units": 30,
+     "value": 1115740
+    },
+    "2026-11": {
+     "units": 24,
+     "value": 874843
+    }
+   }
+  },
+  {
+   "code": "NER176403",
+   "name": "N S Mobile & Electronics (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Royal",
+   "base_units": 209.5,
+   "targets": {
+    "2026-09": {
+     "units": 373,
+     "value": 7692913
+    },
+    "2026-10": {
+     "units": 407,
+     "value": 8566939
+    },
+    "2026-11": {
+     "units": 316,
+     "value": 6717265
+    }
+   }
+  },
+  {
+   "code": "NER176697",
+   "name": "Basanti Mobile System (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Titanium",
+   "base_units": 62.25,
+   "targets": {
+    "2026-09": {
+     "units": 100,
+     "value": 2762425
+    },
+    "2026-10": {
+     "units": 109,
+     "value": 3076276
+    },
+    "2026-11": {
+     "units": 85,
+     "value": 2412082
+    }
+   }
+  },
+  {
+   "code": "NER176734",
+   "name": "Mobile India(Hailakandi) (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 59.5,
+   "targets": {
+    "2026-09": {
+     "units": 48,
+     "value": 1172587
+    },
+    "2026-10": {
+     "units": 53,
+     "value": 1305809
+    },
+    "2026-11": {
+     "units": 41,
+     "value": 1023874
+    }
+   }
+  },
+  {
+   "code": "NER176956",
+   "name": "Happy Mobile Zone (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 32.75,
+   "targets": {
+    "2026-09": {
+     "units": 50,
+     "value": 1301429
+    },
+    "2026-10": {
+     "units": 55,
+     "value": 1449290
+    },
+    "2026-11": {
+     "units": 42,
+     "value": 1136376
+    }
+   }
+  },
+  {
+   "code": "NER177085",
+   "name": "Laskar Mobile Repairing (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Royal",
+   "base_units": 86.0,
+   "targets": {
+    "2026-09": {
+     "units": 140,
+     "value": 3537335
+    },
+    "2026-10": {
+     "units": 152,
+     "value": 3939227
+    },
+    "2026-11": {
+     "units": 118,
+     "value": 3088715
+    }
+   }
+  },
+  {
+   "code": "NER177612",
+   "name": "G S Mobile Gallery (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Royal",
+   "base_units": 68.5,
+   "targets": {
+    "2026-09": {
+     "units": 134,
+     "value": 3837943
+    },
+    "2026-10": {
+     "units": 147,
+     "value": 4273988
+    },
+    "2026-11": {
+     "units": 114,
+     "value": 3351198
+    }
+   }
+  },
+  {
+   "code": "NER177988",
+   "name": "Esha Mobile House (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Royal",
+   "base_units": 80.75,
+   "targets": {
+    "2026-09": {
+     "units": 100,
+     "value": 3043013
+    },
+    "2026-10": {
+     "units": 109,
+     "value": 3388743
+    },
+    "2026-11": {
+     "units": 85,
+     "value": 2657085
+    }
+   }
+  },
+  {
+   "code": "NER178046",
+   "name": "Priya Enterprise(Silchar) (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Royal",
+   "base_units": 85.0,
+   "targets": {
+    "2026-09": {
+     "units": 128,
+     "value": 2926377
+    },
+    "2026-10": {
+     "units": 140,
+     "value": 3258856
+    },
+    "2026-11": {
+     "units": 109,
+     "value": 2555241
+    }
+   }
+  },
+  {
+   "code": "NER178050",
+   "name": "Cell Beat(Hailakandi) (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 52.25,
+   "targets": {
+    "2026-09": {
+     "units": 67,
+     "value": 1749764
+    },
+    "2026-10": {
+     "units": 74,
+     "value": 1948562
+    },
+    "2026-11": {
+     "units": 57,
+     "value": 1527851
+    }
+   }
+  },
+  {
+   "code": "NER178122",
+   "name": "M/S Reba Electronics (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 57.75,
+   "targets": {
+    "2026-09": {
+     "units": 62,
+     "value": 1833251
+    },
+    "2026-10": {
+     "units": 68,
+     "value": 2041535
+    },
+    "2026-11": {
+     "units": 53,
+     "value": 1600750
+    }
+   }
+  },
+  {
+   "code": "NER178248",
+   "name": "Top in Stand (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Grand Royal",
+   "base_units": 107.75,
+   "targets": {
+    "2026-09": {
+     "units": 150,
+     "value": 4170602
+    },
+    "2026-10": {
+     "units": 163,
+     "value": 4644442
+    },
+    "2026-11": {
+     "units": 127,
+     "value": 3641668
+    }
+   }
+  },
+  {
+   "code": "NER178300",
+   "name": "National Watch Electronics (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 40.5,
+   "targets": {
+    "2026-09": {
+     "units": 44,
+     "value": 1015439
+    },
+    "2026-10": {
+     "units": 48,
+     "value": 1130808
+    },
+    "2026-11": {
+     "units": 37,
+     "value": 886657
+    }
+   }
+  },
+  {
+   "code": "NER178882",
+   "name": "Bapsab Electronics (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 23.25,
+   "targets": {
+    "2026-09": {
+     "units": 46,
+     "value": 1230941
+    },
+    "2026-10": {
+     "units": 50,
+     "value": 1370794
+    },
+    "2026-11": {
+     "units": 39,
+     "value": 1074828
+    }
+   }
+  },
+  {
+   "code": "NER00229136",
+   "name": "Bless Mobile Shop (Retailer)",
+   "channel": "GT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 14.75,
+   "targets": {
+    "2026-09": {
+     "units": 12,
+     "value": 543728
+    },
+    "2026-10": {
+     "units": 14,
+     "value": 605503
+    },
+    "2026-11": {
+     "units": 11,
+     "value": 474770
+    }
+   }
+  },
+  {
+   "code": "NER176752",
+   "name": "Fone Inn-1 (Retailer)",
+   "channel": "GT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 20.25,
+   "targets": {
+    "2026-09": {
+     "units": 27,
+     "value": 1529058
+    },
+    "2026-10": {
+     "units": 29,
+     "value": 1702781
+    },
+    "2026-11": {
+     "units": 23,
+     "value": 1335136
+    }
+   }
+  },
+  {
+   "code": "NER177067",
+   "name": "RC Mobi World-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 30.5,
+   "targets": {
+    "2026-09": {
+     "units": 39,
+     "value": 1210335
+    },
+    "2026-10": {
+     "units": 42,
+     "value": 1347847
+    },
+    "2026-11": {
+     "units": 33,
+     "value": 1056835
+    }
+   }
+  },
+  {
+   "code": "NER177804",
+   "name": "Digital House (Retailer)",
+   "channel": "GT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 14.75,
+   "targets": {
+    "2026-09": {
+     "units": 21,
+     "value": 880585
+    },
+    "2026-10": {
+     "units": 23,
+     "value": 980632
+    },
+    "2026-11": {
+     "units": 18,
+     "value": 768906
+    }
+   }
+  },
+  {
+   "code": "NER178340",
+   "name": "Electronic Centre-Bara Bazar (Retailer)",
+   "channel": "GT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 24.25,
+   "targets": {
+    "2026-09": {
+     "units": 34,
+     "value": 1375230
+    },
+    "2026-10": {
+     "units": 37,
+     "value": 1531476
+    },
+    "2026-11": {
+     "units": 29,
+     "value": 1200818
+    }
+   }
+  },
+  {
+   "code": "NER178514",
+   "name": "Emarald Comms-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 32.75,
+   "targets": {
+    "2026-09": {
+     "units": 40,
+     "value": 999889
+    },
+    "2026-10": {
+     "units": 44,
+     "value": 1113490
+    },
+    "2026-11": {
+     "units": 34,
+     "value": 873078
+    }
+   }
+  },
+  {
+   "code": "NER176794",
+   "name": "Achy Cassete Gallery (Retailer)",
+   "channel": "GT",
+   "rds": "Digital Infotech",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 30.5,
+   "targets": {
+    "2026-09": {
+     "units": 26,
+     "value": 1004957
+    },
+    "2026-10": {
+     "units": 28,
+     "value": 1119135
+    },
+    "2026-11": {
+     "units": 22,
+     "value": 877504
+    }
+   }
+  },
+  {
+   "code": "NER178534",
+   "name": "Amplified Communications-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Digital Infotech",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 63.5,
+   "targets": {
+    "2026-09": {
+     "units": 46,
+     "value": 1484327
+    },
+    "2026-10": {
+     "units": 50,
+     "value": 1652967
+    },
+    "2026-11": {
+     "units": 39,
+     "value": 1296078
+    }
+   }
+  },
+  {
+   "code": "NER178742",
+   "name": "Mobile Cafe-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Digital Infotech",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 19.0,
+   "targets": {
+    "2026-09": {
+     "units": 30,
+     "value": 811783
+    },
+    "2026-10": {
+     "units": 32,
+     "value": 904014
+    },
+    "2026-11": {
+     "units": 25,
+     "value": 708830
+    }
+   }
+  },
+  {
+   "code": "NER179047",
+   "name": "Shipra Mobile(NE) (Retailer)",
+   "channel": "GT",
+   "rds": "Digital Infotech",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 24.5,
+   "targets": {
+    "2026-09": {
+     "units": 26,
+     "value": 907338
+    },
+    "2026-10": {
+     "units": 29,
+     "value": 1010425
+    },
+    "2026-11": {
+     "units": 22,
+     "value": 792266
+    }
+   }
+  },
+  {
+   "code": "NER179278",
+   "name": "Ibohal Enterprises-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Digital Infotech",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 27.75,
+   "targets": {
+    "2026-09": {
+     "units": 32,
+     "value": 1058635
+    },
+    "2026-10": {
+     "units": 34,
+     "value": 1178911
+    },
+    "2026-11": {
+     "units": 27,
+     "value": 924374
+    }
+   }
+  },
+  {
+   "code": "NER179457",
+   "name": "Deepak Mobile(NE) (Retailer)",
+   "channel": "GT",
+   "rds": "Digital Infotech",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 27.5,
+   "targets": {
+    "2026-09": {
+     "units": 29,
+     "value": 842821
+    },
+    "2026-10": {
+     "units": 31,
+     "value": 938578
+    },
+    "2026-11": {
+     "units": 24,
+     "value": 735931
+    }
+   }
+  },
+  {
+   "code": "NER176511",
+   "name": "JK Business Services-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Titanium",
+   "base_units": 73.75,
+   "targets": {
+    "2026-09": {
+     "units": 94,
+     "value": 3019671
+    },
+    "2026-10": {
+     "units": 103,
+     "value": 3362749
+    },
+    "2026-11": {
+     "units": 80,
+     "value": 2636703
+    }
+   }
+  },
+  {
+   "code": "NER176858",
+   "name": "Mobile House Miz-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Platinum",
+   "base_units": 43.25,
+   "targets": {
+    "2026-09": {
+     "units": 54,
+     "value": 1411210
+    },
+    "2026-10": {
+     "units": 59,
+     "value": 1571544
+    },
+    "2026-11": {
+     "units": 46,
+     "value": 1232234
+    }
+   }
+  },
+  {
+   "code": "NER177748",
+   "name": "MRC Champhai (Retailer)",
+   "channel": "GT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 34.5,
+   "targets": {
+    "2026-09": {
+     "units": 41,
+     "value": 1281848
+    },
+    "2026-10": {
+     "units": 45,
+     "value": 1427484
+    },
+    "2026-11": {
+     "units": 35,
+     "value": 1119278
+    }
+   }
+  },
+  {
+   "code": "NER177897",
+   "name": "Two in One Sales n Services-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Rainbow Traders",
+   "branch": "Branch 6",
+   "club": "Gold",
+   "base_units": 45.75,
+   "targets": {
+    "2026-09": {
+     "units": 34,
+     "value": 1099530
+    },
+    "2026-10": {
+     "units": 37,
+     "value": 1224453
+    },
+    "2026-11": {
+     "units": 29,
+     "value": 960083
+    }
+   }
+  },
+  {
+   "code": "NER00213573",
+   "name": "Pema Mobile Shoppe (Retailer)",
+   "channel": "GT",
+   "rds": "Himalayan Agencies",
+   "branch": "Branch 7",
+   "club": "Platinum",
+   "base_units": 35.75,
+   "targets": {
+    "2026-09": {
+     "units": 45,
+     "value": 933633
+    },
+    "2026-10": {
+     "units": 49,
+     "value": 1039707
+    },
+    "2026-11": {
+     "units": 38,
+     "value": 815225
+    }
+   }
+  },
+  {
+   "code": "NER176691",
+   "name": "Abdul Electronics (Retailer)",
+   "channel": "GT",
+   "rds": "Himalayan Agencies",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 20.25,
+   "targets": {
+    "2026-09": {
+     "units": 29,
+     "value": 853576
+    },
+    "2026-10": {
+     "units": 31,
+     "value": 950555
+    },
+    "2026-11": {
+     "units": 24,
+     "value": 745322
+    }
+   }
+  },
+  {
+   "code": "NER178116",
+   "name": "NG (Retailer)",
+   "channel": "GT",
+   "rds": "Himalayan Agencies",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 31.25,
+   "targets": {
+    "2026-09": {
+     "units": 37,
+     "value": 1024503
+    },
+    "2026-10": {
+     "units": 40,
+     "value": 1140902
+    },
+    "2026-11": {
+     "units": 31,
+     "value": 894571
+    }
+   }
+  },
+  {
+   "code": "NER179006",
+   "name": "BK Furniture and Electronics (Retailer)",
+   "channel": "GT",
+   "rds": "Himalayan Agencies",
+   "branch": "Branch 7",
+   "club": "Platinum",
+   "base_units": 49.75,
+   "targets": {
+    "2026-09": {
+     "units": 43,
+     "value": 1323134
+    },
+    "2026-10": {
+     "units": 47,
+     "value": 1473461
+    },
+    "2026-11": {
+     "units": 36,
+     "value": 1155328
+    }
+   }
+  },
+  {
+   "code": "NER00295244",
+   "name": "Karnamaya Limbuni (Retailer)",
+   "channel": "GT",
+   "rds": "Himalayan Agencies",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 22.0,
+   "targets": {
+    "2026-09": {
+     "units": 18,
+     "value": 564117
+    },
+    "2026-10": {
+     "units": 20,
+     "value": 628209
+    },
+    "2026-11": {
+     "units": 15,
+     "value": 492573
+    }
+   }
+  },
+  {
+   "code": "NER177668",
+   "name": "Tour Care (Retailer)",
+   "channel": "GT",
+   "rds": "Himalayan Agencies",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 31.0,
+   "targets": {
+    "2026-09": {
+     "units": 36,
+     "value": 942214
+    },
+    "2026-10": {
+     "units": 40,
+     "value": 1049263
+    },
+    "2026-11": {
+     "units": 31,
+     "value": 822718
+    }
+   }
+  },
+  {
+   "code": "NER178357",
+   "name": "V K Lakhotia (Retailer)",
+   "channel": "GT",
+   "rds": "Himalayan Agencies",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 26.25,
+   "targets": {
+    "2026-09": {
+     "units": 33,
+     "value": 896946
+    },
+    "2026-10": {
+     "units": 36,
+     "value": 998852
+    },
+    "2026-11": {
+     "units": 28,
+     "value": 783192
+    }
+   }
+  },
+  {
+   "code": "NER178412",
+   "name": "Kishore Pradhan-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Himalayan Agencies",
+   "branch": "Branch 7",
+   "club": "Platinum",
+   "base_units": 38.25,
+   "targets": {
+    "2026-09": {
+     "units": 63,
+     "value": 1841790
+    },
+    "2026-10": {
+     "units": 69,
+     "value": 2051043
+    },
+    "2026-11": {
+     "units": 53,
+     "value": 1608206
+    }
+   }
+  },
+  {
+   "code": "NER178706",
+   "name": "Jameel Electronic-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Himalayan Agencies",
+   "branch": "Branch 7",
+   "club": "Platinum",
+   "base_units": 28.5,
+   "targets": {
+    "2026-09": {
+     "units": 43,
+     "value": 1476773
+    },
+    "2026-10": {
+     "units": 47,
+     "value": 1644555
+    },
+    "2026-11": {
+     "units": 37,
+     "value": 1289482
+    }
+   }
+  },
+  {
+   "code": "NER00255782",
+   "name": "Mobile Universe(NE) (Retailer)",
+   "channel": "GT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 27.0,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 26,
+     "value": 703096
+    },
+    "2026-10": {
+     "units": 28,
+     "value": 782978
+    },
+    "2026-11": {
+     "units": 21,
+     "value": 613926
+    }
+   }
+  },
+  {
+   "code": "NER00303419",
+   "name": "Computer World (NE)-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 61.0,
+   "targets": {
+    "2026-09": {
+     "units": 25,
+     "value": 797780
+    },
+    "2026-10": {
+     "units": 27,
+     "value": 888419
+    },
+    "2026-11": {
+     "units": 21,
+     "value": 696602
+    }
+   }
+  },
+  {
+   "code": "NER177006",
+   "name": "Arjya Mobile-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Platinum",
+   "base_units": 33.75,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 18,
+     "value": 569173
+    },
+    "2026-10": {
+     "units": 20,
+     "value": 633839
+    },
+    "2026-11": {
+     "units": 16,
+     "value": 496988
+    }
+   }
+  },
+  {
+   "code": "NER178746",
+   "name": "Mobile Centre (Udaipur)-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 31.75,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 24,
+     "value": 770057
+    },
+    "2026-10": {
+     "units": 27,
+     "value": 857547
+    },
+    "2026-11": {
+     "units": 21,
+     "value": 672396
+    }
+   }
+  },
+  {
+   "code": "NER179180",
+   "name": "Sahin Electronics -Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Platinum",
+   "base_units": 49.5,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 53,
+     "value": 1372711
+    },
+    "2026-10": {
+     "units": 57,
+     "value": 1528670
+    },
+    "2026-11": {
+     "units": 44,
+     "value": 1198619
+    }
+   }
+  },
+  {
+   "code": "NER179316",
+   "name": "S R Mobile(NE)-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 25.5,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 18,
+     "value": 569173
+    },
+    "2026-10": {
+     "units": 20,
+     "value": 633839
+    },
+    "2026-11": {
+     "units": 15,
+     "value": 496988
+    }
+   }
+  },
+  {
+   "code": "NER179322",
+   "name": "Mobile World n Repairing (Retailer)",
+   "channel": "GT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 40.75,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 32,
+     "value": 1004423
+    },
+    "2026-10": {
+     "units": 34,
+     "value": 1118540
+    },
+    "2026-11": {
+     "units": 26,
+     "value": 877037
+    }
+   }
+  },
+  {
+   "code": "NER00300573",
+   "name": "Khan Watch & Mobile Shop (Retailer)",
+   "channel": "GT",
+   "rds": "M/s Laxmi Stores",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 23.0,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 27,
+     "value": 837018
+    },
+    "2026-10": {
+     "units": 29,
+     "value": 932117
+    },
+    "2026-11": {
+     "units": 24,
+     "value": 730865
+    }
+   }
+  },
+  {
+   "code": "NER176305",
+   "name": "Rahul Enterprise(NE) (Retailer)",
+   "channel": "GT",
+   "rds": "M/s Laxmi Stores",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 43.25,
+   "targets": {
+    "2026-09": {
+     "units": 49,
+     "value": 1313450
+    },
+    "2026-10": {
+     "units": 54,
+     "value": 1462677
+    },
+    "2026-11": {
+     "units": 42,
+     "value": 1146873
+    }
+   }
+  },
+  {
+   "code": "NER176695",
+   "name": "Maa Kali Store (Retailer)",
+   "channel": "GT",
+   "rds": "M/s Laxmi Stores",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 47.75,
+   "targets": {
+    "2026-09": {
+     "units": 53,
+     "value": 1426468
+    },
+    "2026-10": {
+     "units": 58,
+     "value": 1588536
+    },
+    "2026-11": {
+     "units": 45,
+     "value": 1245557
+    }
+   }
+  },
+  {
+   "code": "NER176776",
+   "name": "Nexus (Retailer)",
+   "channel": "GT",
+   "rds": "M/s Laxmi Stores",
+   "branch": "Branch 7",
+   "club": "Platinum",
+   "base_units": 43.5,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 33,
+     "value": 970942
+    },
+    "2026-10": {
+     "units": 36,
+     "value": 1081255
+    },
+    "2026-11": {
+     "units": 28,
+     "value": 847803
+    }
+   }
+  },
+  {
+   "code": "NER176796",
+   "name": "Online Electronic (Retailer)",
+   "channel": "GT",
+   "rds": "M/s Laxmi Stores",
+   "branch": "Branch 7",
+   "club": "Platinum",
+   "base_units": 44.25,
+   "targets": {
+    "2026-09": {
+     "units": 41,
+     "value": 1446506
+    },
+    "2026-10": {
+     "units": 44,
+     "value": 1610850
+    },
+    "2026-11": {
+     "units": 35,
+     "value": 1263054
+    }
+   }
+  },
+  {
+   "code": "NER177456",
+   "name": "Super Computer (Retailer)",
+   "channel": "GT",
+   "rds": "M/s Laxmi Stores",
+   "branch": "Branch 7",
+   "club": "Titanium",
+   "base_units": 88.25,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 75,
+     "value": 2008846
+    },
+    "2026-10": {
+     "units": 81,
+     "value": 2237079
+    },
+    "2026-11": {
+     "units": 64,
+     "value": 1754075
+    }
+   }
+  },
+  {
+   "code": "NER177528",
+   "name": "New Utsav (Retailer)",
+   "channel": "GT",
+   "rds": "M/s Laxmi Stores",
+   "branch": "Branch 7",
+   "club": "Titanium",
+   "base_units": 93.5,
+   "targets": {
+    "2026-09": {
+     "units": 111,
+     "value": 2792546
+    },
+    "2026-10": {
+     "units": 121,
+     "value": 3109819
+    },
+    "2026-11": {
+     "units": 94,
+     "value": 2438383
+    }
+   }
+  },
+  {
+   "code": "NER00299917",
+   "name": "Hello Electronics (Melarmath)-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 24.25,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 33,
+     "value": 1205308
+    },
+    "2026-10": {
+     "units": 33,
+     "value": 1342247
+    },
+    "2026-11": {
+     "units": 26,
+     "value": 1052445
+    }
+   }
+  },
+  {
+   "code": "NER176590",
+   "name": "This n That-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Titanium",
+   "base_units": 79.25,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 48,
+     "value": 1305749
+    },
+    "2026-10": {
+     "units": 52,
+     "value": 1454102
+    },
+    "2026-11": {
+     "units": 41,
+     "value": 1140149
+    }
+   }
+  },
+  {
+   "code": "NER177119",
+   "name": "Abanrai Electronics-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Grand Royal",
+   "base_units": 163.25,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 115,
+     "value": 4352499
+    },
+    "2026-10": {
+     "units": 125,
+     "value": 4847005
+    },
+    "2026-11": {
+     "units": 97,
+     "value": 3800496
+    }
+   }
+  },
+  {
+   "code": "NER178084",
+   "name": "Maa Electronics-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Royal",
+   "base_units": 104.0,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 94,
+     "value": 3515479
+    },
+    "2026-10": {
+     "units": 103,
+     "value": 3914889
+    },
+    "2026-11": {
+     "units": 80,
+     "value": 3069632
+    }
+   }
+  },
+  {
+   "code": "NER178204",
+   "name": "Sarala Electronics-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 26.0,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 23,
+     "value": 602653
+    },
+    "2026-10": {
+     "units": 25,
+     "value": 671124
+    },
+    "2026-11": {
+     "units": 20,
+     "value": 526223
+    }
+   }
+  },
+  {
+   "code": "NER177224",
+   "name": "Impression (Retailer)",
+   "channel": "GT",
+   "rds": "Himalayan Agencies",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 38.5,
+   "targets": {
+    "2026-09": {
+     "units": 44,
+     "value": 1238082
+    },
+    "2026-10": {
+     "units": 48,
+     "value": 1378746
+    },
+    "2026-11": {
+     "units": 37,
+     "value": 1081063
+    }
+   }
+  },
+  {
+   "code": "NER177408",
+   "name": "Sri Ram Cellzone (Retailer)",
+   "channel": "GT",
+   "rds": "Himalayan Agencies",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 21.5,
+   "targets": {
+    "2026-09": {
+     "units": 22,
+     "value": 548584
+    },
+    "2026-10": {
+     "units": 24,
+     "value": 610910
+    },
+    "2026-11": {
+     "units": 19,
+     "value": 479010
+    }
+   }
+  },
+  {
+   "code": "NER179174",
+   "name": "Amilal and Co (Retailer)",
+   "channel": "GT",
+   "rds": "Himalayan Agencies",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 35.0,
+   "targets": {
+    "2026-09": {
+     "units": 43,
+     "value": 1180443
+    },
+    "2026-10": {
+     "units": 47,
+     "value": 1314558
+    },
+    "2026-11": {
+     "units": 36,
+     "value": 1030734
+    }
+   }
+  },
+  {
+   "code": "NER179176",
+   "name": "Om Mobile Care (Retailer)",
+   "channel": "GT",
+   "rds": "Himalayan Agencies",
+   "branch": "Branch 7",
+   "club": "Platinum",
+   "base_units": 49.75,
+   "targets": {
+    "2026-09": {
+     "units": 66,
+     "value": 1902288
+    },
+    "2026-10": {
+     "units": 72,
+     "value": 2118416
+    },
+    "2026-11": {
+     "units": 56,
+     "value": 1661032
+    }
+   }
+  },
+  {
+   "code": "NER179202",
+   "name": "Darjeeling Tea House (Retailer)",
+   "channel": "GT",
+   "rds": "Himalayan Agencies",
+   "branch": "Branch 7",
+   "club": "Platinum",
+   "base_units": 48.25,
+   "targets": {
+    "2026-09": {
+     "units": 58,
+     "value": 1427380
+    },
+    "2026-10": {
+     "units": 63,
+     "value": 1589551
+    },
+    "2026-11": {
+     "units": 49,
+     "value": 1246353
+    }
+   }
+  },
+  {
+   "code": "NER00211046",
+   "name": "Joyram Mobile & Repairing (Retailer)",
+   "channel": "GT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 20.5,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 15,
+     "value": 535692
+    },
+    "2026-10": {
+     "units": 16,
+     "value": 596554
+    },
+    "2026-11": {
+     "units": 13,
+     "value": 467754
+    }
+   }
+  },
+  {
+   "code": "NER177335",
+   "name": "Maa Manasa (Retailer)",
+   "channel": "GT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Platinum",
+   "base_units": 36.0,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 49,
+     "value": 1171827
+    },
+    "2026-10": {
+     "units": 53,
+     "value": 1304963
+    },
+    "2026-11": {
+     "units": 41,
+     "value": 1023210
+    }
+   }
+  },
+  {
+   "code": "NER178018",
+   "name": "Net To Net (Agr)-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Royal",
+   "base_units": 79.25,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 82,
+     "value": 2176249
+    },
+    "2026-10": {
+     "units": 89,
+     "value": 2423503
+    },
+    "2026-11": {
+     "units": 69,
+     "value": 1900248
+    }
+   }
+  },
+  {
+   "code": "NER178510",
+   "name": "Maa Electronics Mobile(Khowai) (Retailer)",
+   "channel": "GT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Platinum",
+   "base_units": 42.75,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 56,
+     "value": 1272269
+    },
+    "2026-10": {
+     "units": 60,
+     "value": 1416817
+    },
+    "2026-11": {
+     "units": 47,
+     "value": 1110914
+    }
+   }
+  },
+  {
+   "code": "NER178570",
+   "name": "JC Mobile-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Platinum",
+   "base_units": 62.5,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 74,
+     "value": 2410615
+    },
+    "2026-10": {
+     "units": 81,
+     "value": 2684495
+    },
+    "2026-11": {
+     "units": 63,
+     "value": 2104890
+    }
+   }
+  },
+  {
+   "code": "NER178832",
+   "name": "Joyguru Mobile (Retailer)",
+   "channel": "GT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 37.0,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 45,
+     "value": 1372711
+    },
+    "2026-10": {
+     "units": 49,
+     "value": 1528671
+    },
+    "2026-11": {
+     "units": 38,
+     "value": 1198618
+    }
+   }
+  },
+  {
+   "code": "NER189028",
+   "name": "Deb Varieties (Retailer)",
+   "channel": "GT",
+   "rds": "Net To Net",
+   "branch": "Branch 7",
+   "club": "Gold",
+   "base_units": 18.25,
+   "updated": "Target revised 28 Nov 2026",
+   "targets": {
+    "2026-09": {
+     "units": 27,
+     "value": 903981
+    },
+    "2026-10": {
+     "units": 30,
+     "value": 1006686
+    },
+    "2026-11": {
+     "units": 23,
+     "value": 789333
+    }
+   }
+  },
+  {
+   "code": "NER176874",
+   "name": "Sisi Infosys-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "K M Enterprise (NHIN)",
+   "branch": "Branch 4",
+   "club": "Titanium",
+   "base_units": 48.25,
+   "targets": {
+    "2026-09": {
+     "units": 58,
+     "value": 1840645
+    },
+    "2026-10": {
+     "units": 63,
+     "value": 2049769
+    },
+    "2026-11": {
+     "units": 49,
+     "value": 1607207
+    }
+   }
+  },
+  {
+   "code": "NER177889",
+   "name": "SR Enterprise-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "K M Enterprise (NHIN)",
+   "branch": "Branch 4",
+   "club": "Titanium",
+   "base_units": 51.5,
+   "targets": {
+    "2026-09": {
+     "units": 54,
+     "value": 1671192
+    },
+    "2026-10": {
+     "units": 59,
+     "value": 1861064
+    },
+    "2026-11": {
+     "units": 46,
+     "value": 1459244
+    }
+   }
+  },
+  {
+   "code": "NER178752",
+   "name": "M/S Mobile Centre (NE) (Retailer)",
+   "channel": "GT",
+   "rds": "K M Enterprise (NHIN)",
+   "branch": "Branch 4",
+   "club": "Titanium",
+   "base_units": 49.25,
+   "targets": {
+    "2026-09": {
+     "units": 55,
+     "value": 1523575
+    },
+    "2026-10": {
+     "units": 60,
+     "value": 1696674
+    },
+    "2026-11": {
+     "units": 46,
+     "value": 1330348
+    }
+   }
+  },
+  {
+   "code": "NER178792",
+   "name": "Gungli Traders (Retailer)",
+   "channel": "GT",
+   "rds": "K M Enterprise (NHIN)",
+   "branch": "Branch 4",
+   "club": "Platinum",
+   "base_units": 23.0,
+   "targets": {
+    "2026-09": {
+     "units": 26,
+     "value": 951987
+    },
+    "2026-10": {
+     "units": 29,
+     "value": 1060146
+    },
+    "2026-11": {
+     "units": 22,
+     "value": 831252
+    }
+   }
+  },
+  {
+   "code": "NER178930",
+   "name": "U S Enterprise-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "K M Enterprise (NHIN)",
+   "branch": "Branch 4",
+   "club": "Platinum",
+   "base_units": 28.75,
+   "targets": {
+    "2026-09": {
+     "units": 36,
+     "value": 1205822
+    },
+    "2026-10": {
+     "units": 40,
+     "value": 1342821
+    },
+    "2026-11": {
+     "units": 31,
+     "value": 1052895
+    }
+   }
+  },
+  {
+   "code": "NER178966",
+   "name": "RS Enterprise-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "K M Enterprise (NHIN)",
+   "branch": "Branch 4",
+   "club": "Titanium",
+   "base_units": 20.25,
+   "targets": {
+    "2026-09": {
+     "units": 64,
+     "value": 2005518
+    },
+    "2026-10": {
+     "units": 69,
+     "value": 2233373
+    },
+    "2026-11": {
+     "units": 54,
+     "value": 1751169
+    }
+   }
+  },
+  {
+   "code": "NER00305659",
+   "name": "Dipti Mobile Point-Main (Retailer)",
+   "channel": "RMT",
+   "rds": "Star Telecom(West Kameng)",
+   "branch": "Branch 4",
+   "club": "Platinum",
+   "base_units": 43.25,
+   "targets": {
+    "2026-09": {
+     "units": 23,
+     "value": 738654
+    },
+    "2026-10": {
+     "units": 25,
+     "value": 822576
+    },
+    "2026-11": {
+     "units": 19,
+     "value": 644975
+    }
+   }
+  },
+  {
+   "code": "NER177097",
+   "name": "Classic Collection (Retailer)",
+   "channel": "GT",
+   "rds": "Star Telecom(West Kameng)",
+   "branch": "Branch 4",
+   "club": "Gold",
+   "base_units": 25.25,
+   "targets": {
+    "2026-09": {
+     "units": 16,
+     "value": 413224
+    },
+    "2026-10": {
+     "units": 18,
+     "value": 460173
+    },
+    "2026-11": {
+     "units": 14,
+     "value": 360818
+    }
+   }
+  },
+  {
+   "code": "NER00264961",
+   "name": "Nokia Cell Zone (Retailer)",
+   "channel": "GT",
+   "rds": "M/S Ete Hi Choice",
+   "branch": "Branch 4",
+   "club": "Gold",
+   "base_units": 24.5,
+   "targets": {
+    "2026-09": {
+     "units": 11,
+     "value": 292480
+    },
+    "2026-10": {
+     "units": 12,
+     "value": 325710
+    },
+    "2026-11": {
+     "units": 9,
+     "value": 255387
+    }
+   }
+  },
+  {
+   "code": "NER176709",
+   "name": "Chaya Mobile (Retailer)",
+   "channel": "GT",
+   "rds": "M/S Ete Hi Choice",
+   "branch": "Branch 4",
+   "club": "Titanium",
+   "base_units": 64.25,
+   "targets": {
+    "2026-09": {
+     "units": 64,
+     "value": 1562692
+    },
+    "2026-10": {
+     "units": 70,
+     "value": 1740237
+    },
+    "2026-11": {
+     "units": 54,
+     "value": 1364505
+    }
+   }
+  },
+  {
+   "code": "NER177566",
+   "name": "Ms Mari Enterprises (Retailer)",
+   "channel": "GT",
+   "rds": "M/S Ete Hi Choice",
+   "branch": "Branch 4",
+   "club": "Gold",
+   "base_units": 27.75,
+   "targets": {
+    "2026-09": {
+     "units": 30,
+     "value": 897590
+    },
+    "2026-10": {
+     "units": 33,
+     "value": 999569
+    },
+    "2026-11": {
+     "units": 25,
+     "value": 783754
+    }
+   }
+  },
+  {
+   "code": "NER177602",
+   "name": "M/s K.B Enterprise (Retailer)",
+   "channel": "GT",
+   "rds": "M/S Ete Hi Choice",
+   "branch": "Branch 4",
+   "club": "Platinum",
+   "base_units": 47.0,
+   "targets": {
+    "2026-09": {
+     "units": 60,
+     "value": 1587226
+    },
+    "2026-10": {
+     "units": 66,
+     "value": 1767557
+    },
+    "2026-11": {
+     "units": 51,
+     "value": 1385927
+    }
+   }
+  },
+  {
+   "code": "NER178988",
+   "name": "J K Electronic (Retailer)",
+   "channel": "GT",
+   "rds": "M/S Ete Hi Choice",
+   "branch": "Branch 4",
+   "club": "Gold",
+   "base_units": 24.75,
+   "targets": {
+    "2026-09": {
+     "units": 27,
+     "value": 710883
+    },
+    "2026-10": {
+     "units": 30,
+     "value": 791649
+    },
+    "2026-11": {
+     "units": 23,
+     "value": 620726
+    }
+   }
+  },
+  {
+   "code": "NER00307770",
+   "name": "Muthasir Electronics (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 20.5,
+   "updated": "Added 28 Nov 2026 (club to confirm)",
+   "targets": {
+    "2026-09": {
+     "units": 35,
+     "value": 910000
+    },
+    "2026-10": {
+     "units": 40,
+     "value": 1040000
+    },
+    "2026-11": {
+     "units": 30,
+     "value": 780000
+    }
+   }
+  },
+  {
+   "code": "NER00291208",
+   "name": "E K Traders (Retailer)",
+   "channel": "GT",
+   "rds": "Channel Infomatic",
+   "branch": "Branch 1",
+   "club": "Gold",
+   "base_units": 7.75,
+   "updated": "Added 28 Nov 2026 (club to confirm)",
+   "targets": {
+    "2026-09": {
+     "units": 30,
+     "value": 780000
+    },
+    "2026-10": {
+     "units": 35,
+     "value": 910000
+    },
+    "2026-11": {
+     "units": 30,
+     "value": 780000
+    }
+   }
+  }
+ ]
+}

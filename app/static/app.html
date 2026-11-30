@@ -307,6 +307,10 @@ label.lbl small{font-size:13px;font-weight:500;color:var(--muted);margin-top:-4p
       <div class="rank" style="background:var(--bad-bg);color:var(--bad)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v6M9.5 10.5L12 13l2.5-2.5"/><path d="M10.5 18h3"/></svg></div>
       <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px"><b style="font-size:15px">Not uploaded in V-Work</b><span class="note">Sold handsets (background sales) still to upload, day by day</span></div><span class="pill hidden num" id="notupCount" style="background:var(--bad-bg);color:var(--bad)"></span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
 
+    <a class="listCard hidden" href="#/tieup" id="tieupLink">
+      <div class="rank" style="background:var(--good-bg);color:var(--good)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 6h3v2a3 3 0 0 1-3 3M7 6H4v2a3 3 0 0 0 3 3"/></svg></div>
+      <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px"><b style="font-size:15px">3 Months Tie-up Scheme</b><span class="note">Sep-Nov target vs achievement and payout eligibility</span></div><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+
     <a class="listCard hidden" href="#/vreport" id="visitReportLink">
       <div class="rank" style="background:var(--brand-soft);color:var(--brand-ink)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></div>
       <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px"><b style="font-size:15px">Visit report</b><span class="note">Outlets visited and remarks by TL, SS and KAM</span></div><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
@@ -486,6 +490,24 @@ label.lbl small{font-size:13px;font-weight:500;color:var(--muted);margin-top:-4p
       <span class="note" id="sfScope"></span>
     </form>
     <div id="sfResult" style="display:flex;flex-direction:column;gap:12px"></div>
+  </div>
+</section>
+
+<section id="s-tieup" class="screen hidden" aria-label="3 Months Tie-up Scheme">
+  <div class="topbar">
+    <button class="iconBtn" data-back aria-label="Back"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <h1 style="flex:1">3 Months Tie-up</h1>
+  </div>
+  <div class="scroll" style="padding-top:4px">
+    <div class="chipScroll" id="tuTabs" role="group" aria-label="Status">
+      <button type="button" class="chip dark" data-s="all">All</button>
+      <button type="button" class="chip dark" data-s="eligible">Eligible</button>
+      <button type="button" class="chip dark" data-s="within">Within reach</button>
+      <button type="button" class="chip dark" data-s="not">Not eligible</button>
+      <button type="button" class="chip dark" data-s="rds">By RDS</button>
+    </div>
+    <input id="tuSearch" placeholder="Search retailer or code" aria-label="Search retailer" autocomplete="off" style="height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);padding:0 12px;font:inherit">
+    <div id="tuResult" style="display:flex;flex-direction:column;gap:12px"></div>
   </div>
 </section>
 
@@ -833,7 +855,7 @@ function logout(message) {
 
 /* ---------------- router ---------------- */
 let afterRoute = null;
-const SCREENS = ['login', 'home', 'sales', 'vreport', 'punched', 'ftd', 'review', 'vwork', 'focus', 'stock', 'notup', 'visit', 'retailers', 'r360', 'team', 'eod', 'compete', 'centry', 'insights', 'notifications', 'chats', 'chat'];
+const SCREENS = ['login', 'home', 'sales', 'vreport', 'punched', 'ftd', 'review', 'vwork', 'focus', 'stock', 'notup', 'tieup', 'visit', 'retailers', 'r360', 'team', 'eod', 'compete', 'centry', 'insights', 'notifications', 'chats', 'chat'];
 const NAV_SCREENS = { home: 'home', retailers: 'retailers', team: 'home', compete: 'compete', insights: 'home', chats: 'chats' };
 
 function route() {
@@ -856,7 +878,7 @@ function route() {
   window.scrollTo(0, 0);
   const arg = decodeURIComponent(parts.slice(1).join('/') || '');
   if (afterRoute) { const f = afterRoute; afterRoute = null; setTimeout(f, 0); }
-  ({ login: showLogin, home: showHome, sales: showSales, vreport: showVisitReport, punched: showPunched, ftd: showFtd, review: () => showReview(arg), vwork: () => showVwork(arg), focus: () => showFocus(arg), stock: () => showStock(arg), notup: showNotup, visit: () => showVisit(arg), retailers: showRetailers, r360: () => showR360(arg), team: showTeam, eod: showEod, compete: showCompete, centry: () => showCEntry(arg), insights: () => showInsights(arg), notifications: showNotifications, chats: showChats, chat: () => showChat(arg) })[name]();
+  ({ login: showLogin, home: showHome, sales: showSales, vreport: showVisitReport, punched: showPunched, ftd: showFtd, review: () => showReview(arg), vwork: () => showVwork(arg), focus: () => showFocus(arg), stock: () => showStock(arg), notup: showNotup, tieup: showTieup, visit: () => showVisit(arg), retailers: showRetailers, r360: () => showR360(arg), team: showTeam, eod: showEod, compete: showCompete, centry: () => showCEntry(arg), insights: () => showInsights(arg), notifications: showNotifications, chats: showChats, chat: () => showChat(arg) })[name]();
 }
 window.addEventListener('hashchange', route);
 document.addEventListener('click', (e) => {
@@ -987,6 +1009,7 @@ function showHome() {
   $('homeHello').textContent = 'Hi, ' + firstName(user.name);
   $('stockFinderLink').classList.toggle('hidden', !canFindStock());
   $('notupLink').classList.toggle('hidden', !canSeeNotup()); if (canSeeNotup()) loadNotupCount();
+  $('tieupLink').classList.toggle('hidden', !canSeeNotup());
   $('visitReportLink').classList.toggle('hidden', !canSeeVisitReport());
   $('punchedLink').classList.toggle('hidden', !canSeePunched());
   { const r = String(user.role || '').toUpperCase(); const rl = $('reviewLink');
@@ -1830,6 +1853,102 @@ function bindNotup(flat) {
   if (tl) tl.onclick = (e) => { const b = e.target.closest('[data-tl]'); if (!b) return; nu.tl = b.dataset.tl; renderNotup(); };
   $('nuResult').querySelectorAll('[data-share]').forEach((b) => { b.onclick = () => nuShare(nuShareText([flat[Number(b.dataset.share)]])); });
   $('nuResult').querySelectorAll('[data-copy]').forEach((b) => { b.onclick = async () => { try { await navigator.clipboard.writeText(b.dataset.copy); toast('IMEI copied'); } catch { toast('Couldn’t copy', true); } }; });
+}
+/* ---------------- 3 Months Tie-up Scheme (Sep-Nov 2026) ---------------- */
+const tu = { seq: 0, data: null, tab: 'all', q: '', open: '' };
+const TU_STATUS = { eligible: ['Eligible', 'var(--good-bg)', 'var(--good)'], within: ['Within reach', 'var(--warn-bg)', 'var(--warn)'],
+  not: ['Not eligible', 'var(--bad-bg)', 'var(--bad)'], check: ['Check', 'var(--brand-soft)', 'var(--brand-ink)'] };
+const tuPct = (p) => (p == null ? '—' : Math.round(p * 100) + '%');
+const tuMon = (m) => ({ '2026-09': 'Sep', '2026-10': 'Oct', '2026-11': 'Nov' })[m] || m;
+function tuName(n) { return String(n || '').replace(/ \((Retailer|Store)\)$/, ''); }
+function tuColor(p) { return p >= 1 ? 'var(--good)' : p >= 0.9 ? 'var(--warn)' : 'var(--bad)'; }
+function showTieup() {
+  if (!canSeeNotup()) { $('tuResult').innerHTML = '<div class="err">The tie-up scheme view is for TL, SS, RDS, KAM and zone roles.</div>'; return; }
+  tu.tab = store.get('mvt_tu_tab') || 'all';
+  document.querySelectorAll('#tuTabs [data-s]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.s === tu.tab)));
+  $('tuSearch').value = tu.q;
+  if (tu.data) renderTieup(); else runTieup();
+}
+$('tuTabs').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-s]'); if (!b) return;
+  tu.tab = b.dataset.s; store.set('mvt_tu_tab', tu.tab);
+  document.querySelectorAll('#tuTabs [data-s]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  renderTieup();
+});
+$('tuSearch').addEventListener('input', () => { tu.q = $('tuSearch').value.trim(); renderTieup(); });
+async function runTieup() {
+  const seq = ++tu.seq, box = $('tuResult');
+  box.innerHTML = `<div class="card" style="display:flex;flex-direction:column;gap:8px"><b>Working out the tie-up scheme…</b><span class="note">Reads September to November sales, activation and upload status from V-Work. The first look can take up to a minute.</span></div><div class="skeleton" style="height:110px"></div><div class="skeleton" style="height:110px"></div>`;
+  try {
+    const d = await api('/schemes/tieup');
+    if (seq !== tu.seq) return;
+    tu.data = d; renderTieup();
+  } catch (e) {
+    if (seq === tu.seq) box.innerHTML = `<div class="err">${esc(e.message)}</div><button class="btn soft" style="height:44px" onclick="runTieup()">Try again</button>`;
+  }
+}
+function tuHead(d) {
+  const s = d.summary || {}, nov = (d.months || []).find((m) => m.month === '2026-11') || {};
+  const thru = nov.sales_through ? new Date(nov.sales_through + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'short' }) : '';
+  const pct = s.target ? s.achieved / s.target : 0;
+  return `<div class="card" style="display:flex;flex-direction:column;gap:10px">
+    <span class="note" style="font-weight:700">${d.projected ? 'Estimate · November projected to 30 Nov' : 'Final sales · 1 Sep – 30 Nov'}</span>
+    <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap"><b class="num" style="font-size:32px;line-height:1;color:var(--good)">${money(s.payout)}</b><span class="note" style="font-size:14px">est. payout · ${fmt(s.eligible)} eligible retailer${s.eligible === 1 ? '' : 's'}</span></div>
+    <div class="between" style="font-size:14px"><span>3-month achievement</span><b class="num" style="color:${tuColor(pct)}">${money(s.achieved)} / ${money(s.target)} · ${tuPct(pct)}</b></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <span class="pill num" style="background:var(--good-bg);color:var(--good)">${fmt(s.eligible)} eligible</span>
+      <span class="pill num" style="background:var(--warn-bg);color:var(--warn)">${fmt(s.within)} within reach</span>
+      <span class="pill num" style="background:var(--bad-bg);color:var(--bad)">${fmt(s.not_eligible)} not eligible</span>
+    </div>
+    ${s.upload_pending ? `<div class="alert info" style="font-size:13px;line-height:1.45">${fmt(s.upload_pending)} eligible retailer${s.upload_pending === 1 ? ' has' : 's have'} sold handsets not uploaded in V-Work. The scheme needs 100% upload.</div>` : ''}
+    <span class="note" style="font-size:12px">V-Work sales${thru ? ' till ' + esc(thru) : ''}. Y05 left out; T-Series counts up to 10% of each month. Growth is on Apr–Jul average units. MOP and infiltration aren't checked.</span>
+  </div>`;
+}
+function tuCard(r) {
+  const st = TU_STATUS[r.status] || TU_STATUS.not, open = tu.open === r.code;
+  const months = r.months.map((m) => `<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;background:var(--bg);border-radius:10px;padding:8px">
+      <span class="note" style="font-size:12px;font-weight:700">${tuMon(m.month)}${m.closed ? '' : ' (proj.)'}</span>
+      <b class="num" style="font-size:16px;color:${tuColor(m.pct)}">${tuPct(m.pct)}</b>
+      <span class="note num" style="font-size:11.5px">${money(m.projected)} / ${money(m.target)}</span></div>`).join('');
+  const detail = open ? `<div style="display:flex;flex-direction:column;gap:6px;font-size:13.5px">
+      <div class="between"><span>Units / month (Sep–Nov)</span><b class="num">${fmt1(r.avg_units)} vs base ${fmt1(r.base_units)}</b></div>
+      <div class="between"><span>Volume growth</span><b class="num" style="color:${r.growth >= 0.05 ? 'var(--good)' : 'var(--bad)'}">${tuPct(r.growth)}${r.slab ? ' · slab ' + r.slab : ''}</b></div>
+      <div class="between"><span>Payout 1 · Payout 2</span><b class="num">${r.payout_1 ? (r.payout_1 * 100).toFixed(1) + '%' : '—'} · ${r.payout_2 ? (r.payout_2 * 100).toFixed(1) + '%' : '—'}</b></div>
+      <div class="between"><span>Activation (Sep–Nov)</span><b class="num" style="color:${r.activation >= 0.9 ? 'var(--good)' : 'var(--bad)'}">${tuPct(r.activation)}</b></div>
+      <div class="between"><span>Sold, not uploaded</span><b class="num" style="color:${r.not_uploaded ? 'var(--bad)' : 'var(--good)'}">${fmt(r.not_uploaded)}</b></div>
+      ${r.needed_3m ? `<div class="between"><span>Still needed for 3-month target</span><b class="num">${money(r.needed_3m)}</b></div>` : ''}
+      ${r.needed_nov ? `<div class="between"><span>Still needed for Nov 100%</span><b class="num">${money(r.needed_nov)}</b></div>` : ''}
+      <span class="note" style="font-size:12px">${esc([r.code, r.channel, r.club, r.branch].filter(Boolean).join(' · '))}${r.updated ? ' · ' + esc(r.updated) : ''}</span>
+    </div>` : '';
+  return `<div class="card" style="display:flex;flex-direction:column;gap:10px;cursor:pointer" data-code="${esc(r.code)}">
+    <div class="between" style="gap:8px"><b style="font-size:15px;min-width:0">${esc(tuName(r.name))}</b><span class="pill" style="background:${st[1]};color:${st[2]};flex-shrink:0">${esc(st[0])}</span></div>
+    <span class="note" style="font-size:12px">${esc([r.rds, r.tl ? 'TL ' + r.tl : '', r.club].filter(Boolean).join(' · '))}</span>
+    <div class="between" style="font-size:14px"><span>3 months</span><b class="num" style="color:${tuColor(r.pct)}">${money(r.achieved)} / ${money(r.target)} · ${tuPct(r.pct)}</b></div>
+    <div style="display:flex;gap:6px">${months}</div>
+    <div class="between" style="font-size:13.5px"><span class="note">${esc(r.reason)}</span>${r.payout ? `<b class="num" style="color:var(--good)">${money(r.payout)}</b>` : ''}</div>
+    ${detail}
+  </div>`;
+}
+function tuByRds(d) {
+  return (d.summary.by_rds || []).map((x) => {
+    const p = x.target ? x.achieved / x.target : 0;
+    return `<div class="card" style="display:flex;flex-direction:column;gap:6px">
+      <div class="between"><b style="font-size:15px">${esc(x.rds)}</b><b class="num" style="color:${tuColor(p)}">${tuPct(p)}</b></div>
+      <span class="note num" style="font-size:12.5px">${money(x.achieved)} / ${money(x.target)} · ${fmt(x.retailers)} retailers</span>
+      <div class="between" style="font-size:13.5px"><span>${fmt(x.eligible)} eligible · ${fmt(x.within)} within reach</span><b class="num" style="color:var(--good)">${x.payout ? money(x.payout) : '—'}</b></div>
+    </div>`;
+  }).join('');
+}
+function renderTieup() {
+  const d = tu.data, box = $('tuResult'); if (!d) return;
+  $('tuSearch').classList.toggle('hidden', tu.tab === 'rds');
+  if (tu.tab === 'rds') { box.innerHTML = tuHead(d) + tuByRds(d); return; }
+  const q = tu.q.toLowerCase();
+  const rows = (d.retailers || []).filter((r) => (tu.tab === 'all' || r.status === tu.tab || (tu.tab === 'not' && r.status === 'check'))
+    && (!q || String(r.name).toLowerCase().includes(q) || String(r.code).toLowerCase().includes(q)));
+  box.innerHTML = tuHead(d) + (rows.length ? rows.map(tuCard).join('') : `<div class="card note">No retailers here${q ? ' for “' + esc(tu.q) + '”' : ''}.</div>`)
+    + `<span class="note" style="font-size:12px;padding:0 4px">Tap a retailer for growth, activation and upload details. Approximate until the final V-Work check.</span>`;
+  box.querySelectorAll('[data-code]').forEach((c) => { c.onclick = () => { tu.open = tu.open === c.dataset.code ? '' : c.dataset.code; renderTieup(); }; });
 }
 function sfPill(status) {
   const c = status === 'Not moving' ? ['var(--bad-bg)', 'var(--bad)'] : status === 'Slow' ? ['var(--warn-bg)', 'var(--warn)'] : ['var(--good-bg)', 'var(--good)'];

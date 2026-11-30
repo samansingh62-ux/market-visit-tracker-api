@@ -21,7 +21,7 @@ from fastapi import BackgroundTasks, Depends, FastAPI, HTTPException, Query, Fil
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, StreamingResponse, Response
 
-from . import crud, database, schemes_nov, focus_models, visit_report, punched, review, review_export
+from . import crud, database, schemes_nov, focus_models, visit_report, punched, review, review_export, tieup
 from .alignment import alignment, canonical_name
 from . import whatsapp_mcp
 from . import engage, engage_routes
@@ -2407,6 +2407,61 @@ def sales_not_uploaded(
     with _notup_lock:
         _notup_cache[key] = (time.monotonic(), result)
     return result
+
+
+
+_tieup_cache: dict = {}
+_tieup_lock = __import__("threading").Lock()
+
+
+def _tieup_sales() -> dict:
+    """Zone-wide tie-up sales from vwork-live-api, shared by every user for 10 minutes."""
+    now = time.monotonic()
+    with _tieup_lock:
+        hit = _tieup_cache.get("zone")
+        if hit and now - hit[0] < 600:
+            return hit[1]
+    headers = {"X-API-Key": VWORK_LIVE_API_KEY} if VWORK_LIVE_API_KEY else {}
+    with httpx.Client(timeout=httpx.Timeout(240.0, connect=10.0)) as client:
+        response = _vwork_request(client, "GET", f"{VWORK_LIVE_API_URL}/api/v1/schemes/tieup-sales", headers=headers)
+    response.raise_for_status()
+    data = response.json()
+    with _tieup_lock:
+        _tieup_cache["zone"] = (time.monotonic(), data)
+    return data
+
+
+@app.get("/schemes/tieup")
+def tieup_scheme(user: dict = Depends(get_dashboard_user)):
+    """3 Months Tie-up Scheme (Sep-Nov 2026): target vs achievement and approximate payout per retailer,
+    for the retailers in the user's area. November is projected to 30 Nov until the month closes."""
+    if str(user.get("role") or "").upper() not in NOTUP_ROLES:
+        raise HTTPException(status_code=403, detail="The tie-up scheme view is for TL, SS, RDS, KAM and zone roles.")
+    try:
+        sales = _tieup_sales()
+    except Exception as exc:
+        raise HTTPException(status_code=502, detail=f"V-Work sales for the tie-up scheme are unavailable right now: {exc}") from exc
+    rows = tieup.compute(sales)
+    codes = _scoped_retailer_codes(user)
+    if codes is not None:
+        allowed = set(codes)
+        rows = [r for r in rows if r["code"] in allowed]
+    people = {str(r.get("code") or "").upper(): r for r in crud.list_retailers()} if rows else {}
+    for r in rows:
+        p = people.get(r["code"]) or {}
+        r.update({"tl": p.get("tl"), "ss": p.get("ss"), "kam": p.get("kam")})
+    order = {"eligible": 0, "within": 1, "check": 2, "not": 3}
+    rows.sort(key=lambda r: (order.get(r["status"], 9), -r["payout"], -r["pct"]))
+    nov = next((m for m in sales.get("months") or [] if m.get("month") == "2026-11"), {})
+    return {
+        "scheme": tieup.scheme()["name"], "start": tieup.scheme()["start"], "end": tieup.scheme()["end"],
+        "months": sales.get("months"), "sales_as_of": sales.get("as_of"),
+        "projected": (nov.get("days_counted") or 0) < (nov.get("days_in_month") or 30),
+        "policy": {"growth": tieup.GROWTH, "payout_1": tieup.PAYOUT_1, "payout_2": tieup.PAYOUT_2,
+                   "t_series_cap": tieup.T_SERIES_CAP, "activation": tieup.ACTIVATION_NEEDED},
+        "summary": tieup.summary(rows), "retailers": rows,
+        "user": {"name": user.get("name"), "role": user.get("role")},
+    }
 
 
 _focus_cache: dict = {}
