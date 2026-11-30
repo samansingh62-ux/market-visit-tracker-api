@@ -2464,6 +2464,106 @@ def tieup_scheme(user: dict = Depends(get_dashboard_user)):
     }
 
 
+
+X500_TARGETS = __import__("json").loads((Path(__file__).with_name("x500_targets.json")).read_text())
+X500_MODELS = ["X500 Pro Max", "X500 Pro", "X500"]
+_x500_cache: dict = {}
+_x500_lock = __import__("threading").Lock()
+
+
+def _x500_live() -> dict:
+    """Zone-wide X500 pre-bookings and demo units from vwork-live-api, shared for 3 minutes."""
+    with _x500_lock:
+        hit = _x500_cache.get("zone")
+        if hit and time.monotonic() - hit[0] < 180:
+            return hit[1]
+    headers = {"X-API-Key": VWORK_LIVE_API_KEY} if VWORK_LIVE_API_KEY else {}
+    with httpx.Client(timeout=httpx.Timeout(180.0, connect=10.0)) as client:
+        response = _vwork_request(client, "GET", f"{VWORK_LIVE_API_URL}/api/v1/x500/prebooking", headers=headers)
+    response.raise_for_status()
+    data = response.json()
+    with _x500_lock:
+        _x500_cache["zone"] = (time.monotonic(), data)
+    return data
+
+
+@app.get("/x500/prebooking")
+def x500_prebooking(user: dict = Depends(get_dashboard_user)):
+    """X500 series pre-booking vs TL target, X500 demo activation, and which demo stores have pre-booked,
+    for the user's area. Pre-bookings and demos come live from V-Work."""
+    if str(user.get("role") or "").upper() not in NOTUP_ROLES:
+        raise HTTPException(status_code=403, detail="The X500 pre-booking view is for TL, SS, RDS, KAM and zone roles.")
+    try:
+        live = _x500_live()
+    except Exception as exc:
+        raise HTTPException(status_code=502, detail=f"V-Work pre-booking data is unavailable right now: {exc}") from exc
+    codes = _scoped_retailer_codes(user)
+    allowed = None if codes is None else set(codes)
+    pre = [p for p in live.get("prebookings") or [] if allowed is None or str(p.get("retailer_code") or "").upper() in allowed]
+    demos = [d for d in live.get("demos") or [] if allowed is None or str(d.get("retailer_code") or "").upper() in allowed]
+
+    def zero():
+        return {m: 0 for m in X500_MODELS}
+    retailers = {}
+    def ret(code, src):
+        return retailers.setdefault(code, {"code": code, "name": src.get("retailer_name"), "tl": src.get("tl"), "kam": src.get("kam"),
+                                           "rds": src.get("rds"), "booked": zero(), "cancelled": 0, "converted": 0, "stores": [],
+                                           "last_booking": None, "demos": []})
+    tl_booked = {}
+    for p in pre:
+        r = ret(str(p.get("retailer_code") or "").upper(), p)
+        r["stores"].append(p.get("store_name"))
+        r["last_booking"] = max(r["last_booking"] or "", p.get("last_booking") or "") or None
+        tb = tl_booked.setdefault(p.get("tl") or "-", zero())
+        for m, c in (p.get("models") or {}).items():
+            if m in r["booked"]:
+                r["booked"][m] += c.get("booked", 0)
+                tb[m] += c.get("booked", 0)
+            r["cancelled"] += c.get("cancelled", 0)
+            r["converted"] += c.get("converted", 0)
+    for d in demos:
+        r = ret(str(d.get("retailer_code") or "").upper(), d)
+        r["demos"].append({k: d.get(k) for k in ("model", "colour", "delivered", "activated", "not_activated", "store_name")})
+    for r in retailers.values():
+        r["booked_total"] = sum(r["booked"].values())
+        r["has_demo"] = bool(r["demos"])
+        r["demo_units"] = sum(x["delivered"] for x in r["demos"])
+        r["demo_pending"] = sum(x["not_activated"] for x in r["demos"])
+        r["stores"] = sorted({s for s in r["stores"] if s})
+    if codes is None:
+        visible = None
+    else:
+        visible = {str(x.get("tl") or "") for x in crud.list_retailers() if str(x.get("code") or "").upper() in allowed}
+        visible |= {str(r.get("tl") or "") for r in retailers.values()}
+    tls = []
+    for t in X500_TARGETS["tls"]:
+        if visible is not None and t["tl"] not in visible:
+            continue
+        booked = tl_booked.get(t["tl"], zero())
+        target = sum(t["prebooking"].values())
+        tls.append({"tl": t["tl"], "kam": t["kam"], "target": t["prebooking"], "target_total": round(target, 1),
+                    "booked": booked, "booked_total": sum(booked.values()),
+                    "pct": round(sum(booked.values()) / target, 4) if target else None})
+    rows = sorted(retailers.values(), key=lambda r: (not r["has_demo"], r["booked_total"] > 0 if r["has_demo"] else False, -r["booked_total"], r["name"] or ""))
+    booked_all = {m: sum(r["booked"][m] for r in retailers.values()) for m in X500_MODELS}
+    target_all = {m: round(sum(t["target"][m] for t in tls), 1) for m in X500_MODELS}
+    demo_rows = [r for r in rows if r["has_demo"]]
+    return {
+        "since": live.get("since"), "as_of": live.get("as_of"), "daily": live.get("daily"),
+        "summary": {"booked": booked_all, "booked_total": sum(booked_all.values()), "target": target_all,
+                    "target_total": round(sum(target_all.values()), 1),
+                    "cancelled": sum(r["cancelled"] for r in retailers.values()),
+                    "converted": sum(r["converted"] for r in retailers.values()),
+                    "booking_retailers": sum(r["booked_total"] > 0 for r in retailers.values()),
+                    "demo_retailers": len(demo_rows), "demo_no_booking": sum(r["booked_total"] == 0 for r in demo_rows),
+                    "demo_units": sum(r["demo_units"] for r in demo_rows), "demo_pending": sum(r["demo_pending"] for r in demo_rows)},
+        "tls": sorted(tls, key=lambda t: (t["kam"] or "", -(t["pct"] or 0))),
+        "retailers": rows,
+        "unmatched_stores": live.get("unmatched_stores") if codes is None else [],
+        "user": {"name": user.get("name"), "role": user.get("role")},
+    }
+
+
 _focus_cache: dict = {}
 _focus_lock = __import__("threading").Lock()
 

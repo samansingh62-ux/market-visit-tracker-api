@@ -1,0 +1,538 @@
+{
+ "name": "X500 series pre-booking",
+ "source": "KAM and TL Target X500 Series (30 Nov 2026)",
+ "tls": [
+  {
+   "kam": "Biswajit Bania",
+   "tl": "Bichitra Saharia",
+   "prebooking": {
+    "X500 Pro Max": 0.31,
+    "X500 Pro": 0.0,
+    "X500": 3.53
+   },
+   "super_week": {
+    "X500 Pro Max": 0.39,
+    "X500 Pro": 0.0,
+    "X500": 4.4
+   },
+   "super_month": {
+    "X500 Pro Max": 0.48,
+    "X500 Pro": 0.0,
+    "X500": 4.83
+   }
+  },
+  {
+   "kam": "Biswajit Bania",
+   "tl": "Gobindo Mandal",
+   "prebooking": {
+    "X500 Pro Max": 0.71,
+    "X500 Pro": 2.11,
+    "X500": 5.89
+   },
+   "super_week": {
+    "X500 Pro Max": 0.91,
+    "X500 Pro": 2.61,
+    "X500": 7.33
+   },
+   "super_month": {
+    "X500 Pro Max": 1.53,
+    "X500 Pro": 3.61,
+    "X500": 12.56
+   }
+  },
+  {
+   "kam": "Biswajit Bania",
+   "tl": "Krishna Bhowmick",
+   "prebooking": {
+    "X500 Pro Max": 1.22,
+    "X500 Pro": 4.21,
+    "X500": 9.43
+   },
+   "super_week": {
+    "X500 Pro Max": 1.56,
+    "X500 Pro": 5.21,
+    "X500": 11.72
+   },
+   "super_month": {
+    "X500 Pro Max": 2.3,
+    "X500 Pro": 4.82,
+    "X500": 19.33
+   }
+  },
+  {
+   "kam": "Biswajit Bania",
+   "tl": "Saurav Dey",
+   "prebooking": {
+    "X500 Pro Max": 0.92,
+    "X500 Pro": 6.32,
+    "X500": 3.53
+   },
+   "super_week": {
+    "X500 Pro Max": 1.17,
+    "X500 Pro": 7.82,
+    "X500": 4.4
+   },
+   "super_month": {
+    "X500 Pro Max": 2.2,
+    "X500 Pro": 12.05,
+    "X500": 12.56
+   }
+  },
+  {
+   "kam": "Biswajit Bania",
+   "tl": "Subhashish Dasgupta",
+   "prebooking": {
+    "X500 Pro Max": 2.14,
+    "X500 Pro": 11.58,
+    "X500": 11.78
+   },
+   "super_week": {
+    "X500 Pro Max": 2.73,
+    "X500 Pro": 14.33,
+    "X500": 14.65
+   },
+   "super_month": {
+    "X500 Pro Max": 5.07,
+    "X500 Pro": 22.89,
+    "X500": 32.86
+   }
+  },
+  {
+   "kam": "Prasanta Roy",
+   "tl": "Abhishek Pradhan",
+   "prebooking": {
+    "X500 Pro Max": 0.2,
+    "X500 Pro": 1.05,
+    "X500": 1.18
+   },
+   "super_week": {
+    "X500 Pro Max": 0.26,
+    "X500 Pro": 1.3,
+    "X500": 1.47
+   },
+   "super_month": {
+    "X500 Pro Max": 0.29,
+    "X500 Pro": 2.41,
+    "X500": 0.97
+   }
+  },
+  {
+   "kam": "Prasanta Roy",
+   "tl": "Kamal Rai",
+   "prebooking": {
+    "X500 Pro Max": 0.31,
+    "X500 Pro": 2.11,
+    "X500": 1.18
+   },
+   "super_week": {
+    "X500 Pro Max": 0.39,
+    "X500 Pro": 2.61,
+    "X500": 1.47
+   },
+   "super_month": {
+    "X500 Pro Max": 0.57,
+    "X500 Pro": 2.41,
+    "X500": 3.87
+   }
+  },
+  {
+   "kam": "Prasanta Roy",
+   "tl": "Manidipta Bhattacharjee",
+   "prebooking": {
+    "X500 Pro Max": 0.1,
+    "X500 Pro": 0.0,
+    "X500": 1.18
+   },
+   "super_week": {
+    "X500 Pro Max": 0.13,
+    "X500 Pro": 0.0,
+    "X500": 1.47
+   },
+   "super_month": {
+    "X500 Pro Max": 0.38,
+    "X500 Pro": 1.2,
+    "X500": 2.9
+   }
+  },
+  {
+   "kam": "Prasanta Roy",
+   "tl": "Polash Roy",
+   "prebooking": {
+    "X500 Pro Max": 0.1,
+    "X500 Pro": 0.0,
+    "X500": 1.18
+   },
+   "super_week": {
+    "X500 Pro Max": 0.13,
+    "X500 Pro": 0.0,
+    "X500": 1.47
+   },
+   "super_month": {
+    "X500 Pro Max": 0.29,
+    "X500 Pro": 0.0,
+    "X500": 2.9
+   }
+  },
+  {
+   "kam": "Prasanta Roy",
+   "tl": "Rajesh Deb",
+   "prebooking": {
+    "X500 Pro Max": 1.22,
+    "X500 Pro": 5.26,
+    "X500": 8.25
+   },
+   "super_week": {
+    "X500 Pro Max": 1.56,
+    "X500 Pro": 6.51,
+    "X500": 10.26
+   },
+   "super_month": {
+    "X500 Pro Max": 1.82,
+    "X500 Pro": 8.43,
+    "X500": 11.6
+   }
+  },
+  {
+   "kam": "Prasanta Roy",
+   "tl": "Sachin Gurung",
+   "prebooking": {
+    "X500 Pro Max": 0.51,
+    "X500 Pro": 1.05,
+    "X500": 4.71
+   },
+   "super_week": {
+    "X500 Pro Max": 0.65,
+    "X500 Pro": 1.3,
+    "X500": 5.86
+   },
+   "super_month": {
+    "X500 Pro Max": 0.86,
+    "X500 Pro": 2.41,
+    "X500": 6.77
+   }
+  },
+  {
+   "kam": "Prasanta Roy",
+   "tl": "Suman Dey",
+   "prebooking": {
+    "X500 Pro Max": 0.61,
+    "X500 Pro": 4.21,
+    "X500": 2.36
+   },
+   "super_week": {
+    "X500 Pro Max": 0.78,
+    "X500 Pro": 5.21,
+    "X500": 2.93
+   },
+   "super_month": {
+    "X500 Pro Max": 0.77,
+    "X500 Pro": 4.82,
+    "X500": 3.87
+   }
+  },
+  {
+   "kam": "Sailen Das",
+   "tl": "A K Mehbub A Laskar",
+   "prebooking": {
+    "X500 Pro Max": 1.02,
+    "X500 Pro": 1.05,
+    "X500": 10.6
+   },
+   "super_week": {
+    "X500 Pro Max": 1.3,
+    "X500 Pro": 1.3,
+    "X500": 13.19
+   },
+   "super_month": {
+    "X500 Pro Max": 1.43,
+    "X500 Pro": 2.41,
+    "X500": 12.56
+   }
+  },
+  {
+   "kam": "Sailen Das",
+   "tl": "Ajay Rai",
+   "prebooking": {
+    "X500 Pro Max": 0.1,
+    "X500 Pro": 0.0,
+    "X500": 1.18
+   },
+   "super_week": {
+    "X500 Pro Max": 0.13,
+    "X500 Pro": 0.0,
+    "X500": 1.47
+   },
+   "super_month": {
+    "X500 Pro Max": 0.1,
+    "X500 Pro": 0.0,
+    "X500": 0.97
+   }
+  },
+  {
+   "kam": "Sailen Das",
+   "tl": "Bappan Das",
+   "prebooking": {
+    "X500 Pro Max": 0.41,
+    "X500 Pro": 1.05,
+    "X500": 3.53
+   },
+   "super_week": {
+    "X500 Pro Max": 0.52,
+    "X500 Pro": 1.3,
+    "X500": 4.4
+   },
+   "super_month": {
+    "X500 Pro Max": 0.57,
+    "X500 Pro": 1.2,
+    "X500": 4.83
+   }
+  },
+  {
+   "kam": "Sailen Das",
+   "tl": "Bishnu Suklabaidya",
+   "prebooking": {
+    "X500 Pro Max": 0.1,
+    "X500 Pro": 0.0,
+    "X500": 1.18
+   },
+   "super_week": {
+    "X500 Pro Max": 0.13,
+    "X500 Pro": 0.0,
+    "X500": 1.47
+   },
+   "super_month": {
+    "X500 Pro Max": 0.38,
+    "X500 Pro": 0.0,
+    "X500": 3.87
+   }
+  },
+  {
+   "kam": "Sailen Das",
+   "tl": "Debabrata Dey",
+   "prebooking": {
+    "X500 Pro Max": 0.1,
+    "X500 Pro": 0.0,
+    "X500": 1.18
+   },
+   "super_week": {
+    "X500 Pro Max": 0.13,
+    "X500 Pro": 0.0,
+    "X500": 1.47
+   },
+   "super_month": {
+    "X500 Pro Max": 0.1,
+    "X500 Pro": 0.0,
+    "X500": 0.97
+   }
+  },
+  {
+   "kam": "Sailen Das",
+   "tl": "Lalthuammawia",
+   "prebooking": {
+    "X500 Pro Max": 2.85,
+    "X500 Pro": 14.74,
+    "X500": 16.5
+   },
+   "super_week": {
+    "X500 Pro Max": 3.64,
+    "X500 Pro": 18.24,
+    "X500": 20.51
+   },
+   "super_month": {
+    "X500 Pro Max": 5.16,
+    "X500 Pro": 32.53,
+    "X500": 26.1
+   }
+  },
+  {
+   "kam": "Sailen Das",
+   "tl": "Longjam Rojit Singh",
+   "prebooking": {
+    "X500 Pro Max": 0.1,
+    "X500 Pro": 0.0,
+    "X500": 1.18
+   },
+   "super_week": {
+    "X500 Pro Max": 0.13,
+    "X500 Pro": 0.0,
+    "X500": 1.47
+   },
+   "super_month": {
+    "X500 Pro Max": 0.38,
+    "X500 Pro": 1.2,
+    "X500": 2.9
+   }
+  },
+  {
+   "kam": "Sailen Das",
+   "tl": "Monojit Rudra Paul",
+   "prebooking": {
+    "X500 Pro Max": 0.41,
+    "X500 Pro": 1.05,
+    "X500": 3.53
+   },
+   "super_week": {
+    "X500 Pro Max": 0.52,
+    "X500 Pro": 1.3,
+    "X500": 4.4
+   },
+   "super_month": {
+    "X500 Pro Max": 0.67,
+    "X500 Pro": 3.61,
+    "X500": 3.87
+   }
+  },
+  {
+   "kam": "Sailen Das",
+   "tl": "R.Zodinthara",
+   "prebooking": {
+    "X500 Pro Max": 0.81,
+    "X500 Pro": 6.32,
+    "X500": 2.36
+   },
+   "super_week": {
+    "X500 Pro Max": 1.04,
+    "X500 Pro": 7.82,
+    "X500": 2.93
+   },
+   "super_month": {
+    "X500 Pro Max": 1.91,
+    "X500 Pro": 14.46,
+    "X500": 7.73
+   }
+  },
+  {
+   "kam": "Sailen Das",
+   "tl": "Ratan Chandra Dey",
+   "prebooking": {
+    "X500 Pro Max": 0.61,
+    "X500 Pro": 0.0,
+    "X500": 7.07
+   },
+   "super_week": {
+    "X500 Pro Max": 0.78,
+    "X500 Pro": 0.0,
+    "X500": 8.79
+   },
+   "super_month": {
+    "X500 Pro Max": 0.77,
+    "X500 Pro": 0.0,
+    "X500": 7.73
+   }
+  },
+  {
+   "kam": "Sailen Das",
+   "tl": "Robert Zoramthara",
+   "prebooking": {
+    "X500 Pro Max": 1.02,
+    "X500 Pro": 7.37,
+    "X500": 3.53
+   },
+   "super_week": {
+    "X500 Pro Max": 1.3,
+    "X500 Pro": 9.12,
+    "X500": 4.4
+   },
+   "super_month": {
+    "X500 Pro Max": 1.53,
+    "X500 Pro": 10.84,
+    "X500": 6.77
+   }
+  },
+  {
+   "kam": "Sailen Das",
+   "tl": "Stallon Ningthoujam",
+   "prebooking": {
+    "X500 Pro Max": 0.51,
+    "X500 Pro": 2.11,
+    "X500": 3.53
+   },
+   "super_week": {
+    "X500 Pro Max": 0.65,
+    "X500 Pro": 2.61,
+    "X500": 4.4
+   },
+   "super_month": {
+    "X500 Pro Max": 1.15,
+    "X500 Pro": 3.61,
+    "X500": 8.7
+   }
+  },
+  {
+   "kam": "Sailen Das",
+   "tl": "V. Lalbiakdika",
+   "prebooking": {
+    "X500 Pro Max": 0.71,
+    "X500 Pro": 5.26,
+    "X500": 2.36
+   },
+   "super_week": {
+    "X500 Pro Max": 0.91,
+    "X500 Pro": 6.51,
+    "X500": 2.93
+   },
+   "super_month": {
+    "X500 Pro Max": 0.96,
+    "X500 Pro": 6.02,
+    "X500": 4.83
+   }
+  },
+  {
+   "kam": "Vacant-Arunachal",
+   "tl": "Ajoy Gogoi",
+   "prebooking": {
+    "X500 Pro Max": 0.2,
+    "X500 Pro": 0.0,
+    "X500": 2.36
+   },
+   "super_week": {
+    "X500 Pro Max": 0.26,
+    "X500 Pro": 0.0,
+    "X500": 2.93
+   },
+   "super_month": {
+    "X500 Pro Max": 0.96,
+    "X500 Pro": 3.61,
+    "X500": 6.77
+   }
+  },
+  {
+   "kam": "Vacant-Arunachal",
+   "tl": "Biru Subba",
+   "prebooking": {
+    "X500 Pro Max": 0.61,
+    "X500 Pro": 3.16,
+    "X500": 3.53
+   },
+   "super_week": {
+    "X500 Pro Max": 0.78,
+    "X500 Pro": 3.91,
+    "X500": 4.4
+   },
+   "super_month": {
+    "X500 Pro Max": 2.01,
+    "X500 Pro": 7.23,
+    "X500": 14.5
+   }
+  },
+  {
+   "kam": "Vacant-Arunachal",
+   "tl": "Manash Borah",
+   "prebooking": {
+    "X500 Pro Max": 0.1,
+    "X500 Pro": 0.0,
+    "X500": 1.18
+   },
+   "super_week": {
+    "X500 Pro Max": 0.13,
+    "X500 Pro": 0.0,
+    "X500": 1.47
+   },
+   "super_month": {
+    "X500 Pro Max": 0.38,
+    "X500 Pro": 1.2,
+    "X500": 2.9
+   }
+  }
+ ]
+}
