@@ -312,6 +312,13 @@ def on_startup():
 
 
 @app.on_event("startup")
+def start_md_kpi_snapshot():
+    """Keep the MD KPI dashboard in the md_kpi_snapshot table (readable from Render)."""
+    from . import md_kpi_snapshot
+    md_kpi_snapshot.start(VWORK_LIVE_API_URL, VWORK_LIVE_API_KEY)
+
+
+@app.on_event("startup")
 async def start_notification_scheduler():
     app.state.notification_task = asyncio.create_task(_notification_scheduler())
 
