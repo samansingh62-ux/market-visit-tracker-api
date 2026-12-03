@@ -316,6 +316,8 @@ def start_md_kpi_snapshot():
     """Keep the MD KPI dashboard in the md_kpi_snapshot table (readable from Render)."""
     from . import md_kpi_snapshot
     md_kpi_snapshot.start(VWORK_LIVE_API_URL, VWORK_LIVE_API_KEY)
+    from . import retailer_sales_snapshot
+    retailer_sales_snapshot.start(VWORK_LIVE_API_URL, VWORK_LIVE_API_KEY)
 
 
 @app.on_event("startup")
