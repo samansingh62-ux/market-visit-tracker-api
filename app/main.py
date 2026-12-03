@@ -2519,7 +2519,7 @@ def x500_prebooking(user: dict = Depends(get_dashboard_user)):
     def ret(code, src):
         return retailers.setdefault(code, {"code": code, "name": src.get("retailer_name"), "tl": src.get("tl"), "kam": src.get("kam"),
                                            "rds": src.get("rds"), "booked": zero(), "cancelled": 0, "converted": 0, "stores": [],
-                                           "last_booking": None, "demos": []})
+                                           "last_booking": None, "demos": [], "sold": zero(), "sold_value": 0})
     tl_booked = {}
     for p in pre:
         r = ret(str(p.get("retailer_code") or "").upper(), p)
@@ -2535,7 +2535,20 @@ def x500_prebooking(user: dict = Depends(get_dashboard_user)):
     for d in demos:
         r = ret(str(d.get("retailer_code") or "").upper(), d)
         r["demos"].append({k: d.get(k) for k in ("model", "colour", "delivered", "activated", "not_activated", "store_name")})
+    sold_rows = [x for x in live.get("sales") or [] if allowed is None or str(x.get("retailer_code") or "").upper() in allowed]
+    tl_of = {str(x.get("code") or "").upper(): x.get("tl") for x in crud.list_retailers()} if sold_rows else {}
+    tl_sold = {}
+    for x in sold_rows:
+        code = str(x.get("retailer_code") or "").upper()
+        r = ret(code, x)
+        r["sold_value"] += x.get("value") or 0
+        ts = tl_sold.setdefault(x.get("tl") or tl_of.get(code) or "-", zero())
+        for m, u in (x.get("models") or {}).items():
+            if m in r["sold"]:
+                r["sold"][m] += u
+                ts[m] += u
     for r in retailers.values():
+        r["sold_total"] = sum(r["sold"].values())
         r["booked_total"] = sum(r["booked"].values())
         r["has_demo"] = bool(r["demos"])
         r["demo_units"] = sum(x["delivered"] for x in r["demos"])
@@ -2552,15 +2565,26 @@ def x500_prebooking(user: dict = Depends(get_dashboard_user)):
             continue
         booked = tl_booked.get(t["tl"], zero())
         target = sum(t["prebooking"].values())
+        sold = tl_sold.get(t["tl"], zero())
+        st = sum(t["super_month"].values())
         tls.append({"tl": t["tl"], "kam": t["kam"], "target": t["prebooking"], "target_total": round(target, 1),
                     "booked": booked, "booked_total": sum(booked.values()),
-                    "pct": round(sum(booked.values()) / target, 4) if target else None})
+                    "pct": round(sum(booked.values()) / target, 4) if target else None,
+                    "sale_target": t["super_month"], "sale_target_total": round(st, 1), "sold": sold, "sold_total": sum(sold.values()),
+                    "sale_pct": round(sum(sold.values()) / st, 4) if st else None})
     rows = sorted(retailers.values(), key=lambda r: (not r["has_demo"], r["booked_total"] > 0 if r["has_demo"] else False, -r["booked_total"], r["name"] or ""))
     booked_all = {m: sum(r["booked"][m] for r in retailers.values()) for m in X500_MODELS}
     target_all = {m: round(sum(t["target"][m] for t in tls), 1) for m in X500_MODELS}
     demo_rows = [r for r in rows if r["has_demo"]]
+    sold_all = {m: sum(r["sold"][m] for r in retailers.values()) for m in X500_MODELS}
+    sale_target_all = {m: round(sum(t["sale_target"][m] for t in tls), 1) for m in X500_MODELS}
     return {
         "since": live.get("since"), "as_of": live.get("as_of"), "daily": live.get("daily"),
+        "sale_since": live.get("sale_since"), "sales_daily": live.get("sales_daily") or {},
+        "sales": {"sold": sold_all, "sold_total": sum(sold_all.values()), "value": sum(r["sold_value"] for r in retailers.values()),
+                  "target": sale_target_all, "target_total": round(sum(sale_target_all.values()), 1),
+                  "retailers": sum(r["sold_total"] > 0 for r in retailers.values()),
+                  "demo_no_sale": sum(r["sold_total"] == 0 for r in demo_rows)},
         "summary": {"booked": booked_all, "booked_total": sum(booked_all.values()), "target": target_all,
                     "target_total": round(sum(target_all.values()), 1),
                     "cancelled": sum(r["cancelled"] for r in retailers.values()),
