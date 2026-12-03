@@ -318,6 +318,8 @@ def start_md_kpi_snapshot():
     md_kpi_snapshot.start(VWORK_LIVE_API_URL, VWORK_LIVE_API_KEY)
     from . import retailer_sales_snapshot
     retailer_sales_snapshot.start(VWORK_LIVE_API_URL, VWORK_LIVE_API_KEY)
+    from . import sales_detail_snapshot
+    sales_detail_snapshot.start(VWORK_LIVE_API_URL, VWORK_LIVE_API_KEY)
 
 
 @app.on_event("startup")
