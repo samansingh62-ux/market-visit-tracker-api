@@ -1720,7 +1720,7 @@ function renderFocus(d, v) {
 /* ---------------- STOCK FINDER ---------------- */
 const FINDER_ROLES = ['TL', 'SS', 'KAM', 'CEO', 'ADMIN', 'VIEWER', 'MANAGER'];
 function canFindStock() { return view === 'zone' || FINDER_ROLES.includes(String(user.role || '').toUpperCase()); }
-let sfModel = '', sfSeq = 0, sfFilter = 'returns', sfLast = null;
+let sfModel = '', sfSeq = 0, sfFilter = 'returns', sfLast = null, sfLife = 'All';
 function sfDays() { const d = Number(store.get('mvt_sf_days')); return [15, 30, 45, 60].includes(d) ? d : 30; }
 function showStock(model) {
   if (!canFindStock()) { $('sfResult').innerHTML = '<div class="err">The stock finder is for TL, SS, KAM and zone roles.</div>'; return; }
@@ -2109,13 +2109,21 @@ function renderX500() {
   }
   box.innerHTML = x5Head(d) + body;
 }
+function lcTag(st) {
+  if (!st) return '';
+  const c = st === 'NPL' ? ['#E0E9FF', '#1D4ED8', 'New launch'] : st === 'EOL' ? ['#ECEEF2', '#6B7280', 'End of life'] : ['#DCF5EF', '#0F766E', 'Running model'];
+  return `<span class="pill" title="${c[2]}" style="background:${c[0]};color:${c[1]};font-size:11px;padding:2px 7px;margin-left:6px;vertical-align:2px">${esc(st)}</span>`;
+}
 function sfPill(status) {
   const c = status === 'Not moving' ? ['var(--bad-bg)', 'var(--bad)'] : status === 'Slow' ? ['var(--warn-bg)', 'var(--warn)'] : ['var(--good-bg)', 'var(--good)'];
   return `<span class="pill" style="background:${c[0]};color:${c[1]}">${esc(status)}</span>`;
 }
 function renderStockSummary(d) {
   const s = d.summary || {}, models = d.models || [];
-  const moving = models.filter((m) => m.not_moving_units || m.slow_units);
+  const lifeOk = (m) => sfLife === 'All' || m.status === sfLife;
+  const moving = models.filter((m) => (m.not_moving_units || m.slow_units) && lifeOk(m));
+  const lifeChips = `<div class="chipScroll" style="margin:0;padding:0" role="group" aria-label="Model status">${['All', 'NPL', 'Running', 'EOL'].map((l) =>
+    `<button class="chip" data-life="${l}" aria-pressed="${sfLife === l}">${l === 'All' ? 'All models' : l} ${fmt(l === 'All' ? models.length : models.filter((m) => m.status === l).length)}</button>`).join('')}</div>`;
   $('sfResult').innerHTML = `
     <div class="hero" style="gap:12px">
       <div class="lite" style="font-size:14px;font-weight:600">No sale in the last ${d.days} days</div>
@@ -2128,11 +2136,13 @@ function renderStockSummary(d) {
       <div class="lite" style="font-size:13px">Slow means selling, but holding more than ${d.slow_days} days of stock. Stock as of today.</div>
     </div>
     <div class="sectionHead"><h2>Models to look at</h2><span class="note">Tap one for the counters</span></div>
+    ${lifeChips}<span class="note" style="font-size:12px">NPL = new launch · EOL = end of life, as per the zone Inventory Management sheet${d.model_status_as_of ? ' (' + esc(d.model_status_as_of) + ')' : ''}.</span>
     <div style="display:flex;flex-direction:column;gap:8px">${moving.length ? moving.map((m) => `
       <a class="listCard" href="#/stock/${encodeURIComponent(m.model)}">
-        <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px"><b class="ellipsis" style="font-size:15px">${esc(m.model)}</b>
+        <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px"><b class="ellipsis" style="font-size:15px">${esc(m.model)}${lcTag(m.status)}</b>
         <span class="note num">${m.not_moving_units ? `<b style="color:var(--bad)">${fmt(m.not_moving_units)} not moving</b> at ${fmt(m.not_moving_counters)} counter${m.not_moving_counters === 1 ? '' : 's'}` : 'All selling'}${m.slow_units ? ` · ${fmt(m.slow_units)} slow` : ''} · ${fmt(m.stock)} in stock</span></div>
-        <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>`).join('') : '<div class="card note">Everything in stock in your area has sold in the last ' + d.days + ' days.</div>'}</div>`;
+        <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>`).join('') : (sfLife !== 'All' ? `<div class="card note">No ${esc(sfLife)} models need a look right now.</div>` : '<div class="card note">Everything in stock in your area has sold in the last ' + d.days + ' days.</div>')}</div>`;
+  $('sfResult').querySelectorAll('[data-life]').forEach((b) => b.onclick = () => { sfLife = b.dataset.life; renderStockSummary(d); });
 }
 function renderStockModel(d) {
   const vs = d.variants || [];
@@ -2151,7 +2161,7 @@ function renderStockModel(d) {
     ${vs.map((v, vi) => {
       const rows = v.holders.filter(filt);
       return `<div class="card" style="display:flex;flex-direction:column;gap:10px">
-        <div class="between" style="align-items:flex-start"><div style="display:flex;flex-direction:column;gap:2px"><b style="font-size:16px">${esc(v.variant)}</b>
+        <div class="between" style="align-items:flex-start"><div style="display:flex;flex-direction:column;gap:2px"><b style="font-size:16px">${esc(v.variant)}${lcTag(v.status)}</b>
           <span class="note num">${fmt(v.stock)} in stock · ${fmt(v.sold)} sold in ${d.days} days</span></div>
           ${v.not_moving_units ? `<span class="pill num" style="background:var(--bad-bg);color:var(--bad)">${fmt(v.not_moving_units)} not moving</span>` : ''}</div>
         ${rows.length ? rows.map((h) => `
