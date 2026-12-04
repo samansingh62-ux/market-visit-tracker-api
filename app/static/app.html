@@ -2676,11 +2676,12 @@ function showR360(code) {
   api(`/retailers/${encodeURIComponent(r360Code)}/360`).then((d) => { if (r360Code === String(code).toUpperCase()) { r360Data = d; renderR360(); } })
     .catch((e) => { r360Data = { error: e.message }; renderR360(); });
 }
-/* November 2026 retailer schemes for one counter (provisional, from V-Work uploads). */
+/* Monthly retailer schemes for one counter (provisional, from V-Work uploads). December 2026: Top-Up + Focus / Clearance / Additional. */
 function schemesHtml(row) {
   const S = row && row.schemes;
-  if (!S) return `<div class="card note">${row ? 'November scheme figures are not available right now. Try again in a few minutes.' : 'Scheme figures appear once live sales load.'}</div>`;
+  if (!S) return `<div class="card note">${row ? 'Scheme figures are not available right now. Try again in a few minutes.' : 'Scheme figures appear once live sales load.'}</div>`;
   const P = S.periods || {};
+  const isDec = S.month === '2026-12', mon = isDec ? 'Dec' : 'Nov', monFull = isDec ? 'December' : 'November';
   const when = (p, label) => p && p.closed ? `${label} · closed` : p && p.days_left != null ? `${label} · ${p.days_left} day${p.days_left === 1 ? '' : 's'} left` : label;
   const head = (title, sub, amt) => `<div class="between" style="align-items:baseline;gap:8px"><b style="font-size:15px">${title}</b><b class="num" style="font-size:17px">${amt == null ? '—' : money(amt)}</b></div><span class="note" style="margin-top:-6px">${sub}</span>`;
   const card = (inner) => `<div class="card" style="display:flex;flex-direction:column;gap:10px">${inner}</div>`;
@@ -2709,7 +2710,7 @@ function schemesHtml(row) {
     const unsold = (g.lines || []).filter((l) => !show(l)).map((l) => l.series);
     if (!sold.length && !showUnsold) return '';
     const ex = modelOpen && g.stock_extra > 0 ? `<span class="note" style="color:var(--good);font-weight:700;margin-top:-4px">Selling the stock on hand adds ${money(g.stock_extra)}</span>` : '';
-    return card(head(title, when(period, '1–15 Nov'), g.payout) + ex +
+    return card(head(title, when(period, '1–15 ' + mon), g.payout) + ex +
       (sold.length ? `<div>${sold.map(lineRow).join('')}</div>` : '') +
       (showUnsold && unsold.length ? `<span class="note">Not sold yet${modelOpen && sold.some((l) => l.stock != null) ? ', no stock' : ''}: ${unsold.map(esc).join(', ')}</span>` : ''));
   };
@@ -2730,19 +2731,25 @@ function schemesHtml(row) {
   const sb = S.shopboy || {};
   const sbLine = (label, x) => `<div class="kv" style="align-items:flex-start"><div style="display:flex;flex-direction:column;gap:2px"><b>${label}</b>${x.next_from ? `<span class="note">${money(x.value_more)} more → ${money(x.next_amount)}</span>` : '<span class="note">Top slab</span>'}</div><b class="num">${money(x.amount)}</b></div>`;
 
+  // Special Top-Up (December): per unit on two variants
+  const t = S.topup || null;
+  const topOpen = P.topup && !P.topup.closed;
+  const topRow = (l) => `<div class="kv" style="align-items:flex-start"><div style="display:flex;flex-direction:column;gap:2px;min-width:0"><b>${esc(l.series)}</b><span class="num note">${fmt(l.units)} sold · ₹${fmt(l.rate)}/unit</span>${topOpen && l.stock > 0 ? `<span class="note" style="color:var(--good);font-weight:700">In stock ${fmt(l.stock)} → +${money(l.if_all_sold.extra)} if sold by ${esc(String(P.topup.end).slice(8))} Dec</span>` : ''}</div><b class="num">${money(l.payout)}</b></div>`;
+  const topCard = t ? card(head('Special Top-Up', when(P.topup, '1–10 Dec') + ' · per unit, on top of Focus', t.payout) + `<div>${t.lines.map(topRow).join('')}</div>`) : '';
   const sh = S.shared;
   return (sh ? `<div class="alert info" style="font-size:13px;line-height:1.45">Schemes are worked out on the whole retailer: <b>${esc(sh.retailer_name || sh.retailer_code)}</b>, all ${sh.stores} stores together. Every store shows the same figures.</div>` : '') +
-    card(`<span class="note" style="font-weight:700">November schemes · provisional</span><b class="num" style="font-size:30px;line-height:1">${money(S.total)}</b>
-      <span class="note">Booster + Focus + Clearance + Additional + Back Support. Paid only with 100% V-Work upload and 90% activation; pre-activation above 5% cuts 20%; MOP breach or infiltration voids it.</span>
-      ${modelOpen && S.stock_extra > 0 ? `<div class="alert info" style="font-size:13px;line-height:1.45;margin-top:2px"><span><b>+${money(S.stock_extra)} more</b> if the ${fmt(S.stock_units)} scheme-model units in stock here are sold by ${esc(String((P.models || {}).end || '').slice(8))} Nov. Model slabs count sales till then.</span></div>` : ''}`) +
-    card(head('Booster', bSub, b.payout) + bBody) +
+    card(`<span class="note" style="font-weight:700">${monFull} schemes · provisional</span><b class="num" style="font-size:30px;line-height:1">${money(S.total)}</b>
+      <span class="note">${isDec ? 'Special Top-Up + Focus + Clearance + Additional' : 'Booster + Focus + Clearance + Additional + Back Support'}. Paid only with 100% V-Work upload and 90% activation; pre-activation above 5% cuts 20%; MOP breach or infiltration voids it.</span>
+      ${modelOpen && S.stock_extra > 0 ? `<div class="alert info" style="font-size:13px;line-height:1.45;margin-top:2px"><span><b>+${money(S.stock_extra)} more</b> if the scheme-model stock here is sold in time (model slabs count sales till ${esc(String((P.models || {}).end || '').slice(8))} ${mon}${isDec ? ', top-up till 10 Dec' : ''}).</span></div>` : ''}`) +
+    (S.booster ? card(head('Booster', bSub, b.payout) + bBody) : '') +
+    topCard +
     group('Focus Model', S.focus || {}, P.models, true) +
     group('Clearance Model', S.clearance || {}, P.models, false) +
     group('Additional Model', S.additional || {}, P.models, false) +
-    (modelsLeft ? `<div class="card note">Clearance (Y51 Pro, V70 FE, X300 Ultra) and Additional (Y05, X300 FE, X Fold6): none sold here yet. ${modelOpen ? 'Pays until 15 Nov.' : ''}</div>` : '') +
-    card(head('Back Support Margin', `${when(P.month, 'November')} · 90% of value target to qualify`, m.payable) + bsBody) +
-    card(`<b style="font-size:15px">Shop boy slab</b><span class="note" style="margin-top:-6px">Only if a shop boy is placed here (not VBA / FVBA). Non-T value ${money(sb.value)}</span>` +
-      (sb.core ? sbLine('Core shop boy', sb.core) + sbLine('Uniform shop boy', sb.uniform) : '')) +
+    (modelsLeft ? `<div class="card note">Clearance (${isDec ? 'Y51 Pro, V70 FE' : 'Y51 Pro, V70 FE, X300 Ultra'}) and Additional (Y05, X300 FE, X Fold6): none sold here yet. ${modelOpen ? 'Pays until 15 ' + mon + '.' : ''}</div>` : '') +
+    (S.back_support ? card(head('Back Support Margin', `${when(P.month, 'November')} · 90% of value target to qualify`, m.payable) + bsBody) : '') +
+    (S.shopboy ? card(`<b style="font-size:15px">Shop boy slab</b><span class="note" style="margin-top:-6px">Only if a shop boy is placed here (not VBA / FVBA). Non-T value ${money(sb.value)}</span>` +
+      (sb.core ? sbLine('Core shop boy', sb.core) + sbLine('Uniform shop boy', sb.uniform) : '')) : '') +
     '<div class="note" style="padding:0 4px">If this counter signed a Special Commitment, Focus pay-out on the committed models is replaced by the commitment rate.</div>';
 }
 const R360_TABS = ['Sales', 'Stock', 'Schemes', 'Visits', 'Compete'];

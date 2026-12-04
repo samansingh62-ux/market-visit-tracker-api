@@ -21,7 +21,7 @@ from fastapi import BackgroundTasks, Depends, FastAPI, HTTPException, Query, Fil
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, StreamingResponse, Response
 
-from . import crud, database, schemes_nov, focus_models, visit_report, punched, review, review_export, tieup
+from . import crud, database, schemes_nov, schemes_dec, focus_models, visit_report, punched, review, review_export, tieup
 from .alignment import alignment, canonical_name
 from . import whatsapp_mcp
 from . import engage, engage_routes
@@ -1206,11 +1206,11 @@ def export_all_data_xlsx(user: dict = Depends(get_dashboard_user)):
         ("Productive Retailers", summary.get("productive_retailers", 0)),
         ("Zero Sales Retailers", summary.get("zero_sales_retailers", 0)),
         ("Visits", len(visits)),
-        ("Booster (1-10 Nov) Eligible Units", summary.get("scheme_eligible_units", 0)),
-        ("Booster (1-10 Nov) Provisional Payout", summary.get("scheme_payout", 0)),
-        ("Focus Model (1-15 Nov) Provisional Payout", summary.get("focus_scheme_payout", 0)),
-        ("Clearance Model (1-15 Nov) Provisional Payout", summary.get("clearance_scheme_payout", 0)),
-        ("Additional Model (1-15 Nov) Provisional Payout", summary.get("additional_scheme_payout", 0)),
+        ("Special Top-Up (1-10 Dec) Units", summary.get("scheme_eligible_units", 0)),
+        ("Special Top-Up (1-10 Dec) Provisional Payout", summary.get("scheme_payout", 0)),
+        ("Focus Model (1-15 Dec) Provisional Payout", summary.get("focus_scheme_payout", 0)),
+        ("Clearance Model (1-15 Dec) Provisional Payout", summary.get("clearance_scheme_payout", 0)),
+        ("Additional Model (1-15 Dec) Provisional Payout", summary.get("additional_scheme_payout", 0)),
         ("Back Support Base Margin", summary.get("back_support_base_margin", 0)),
         ("Back Support Known Payable", summary.get("back_support_payable_known", 0)),
         ("Scope", "Full Zone A" if user.get("role") in ("MANAGER", "CEO", "ADMIN", "VIEWER") else f"{user.get('role')} hierarchy only"),
@@ -1220,7 +1220,7 @@ def export_all_data_xlsx(user: dict = Depends(get_dashboard_user)):
     finish(ws)
 
     ws = wb.create_sheet("Retailer Performance")
-    ws.append(["Retailer Code","Retailer","Town","District","TL","SS","RDS","Zone","Club","Target","MTD Sales","Achievement %","Gap","Required / Day","Stock","Avg / Day","DOS","Booster Type","Booster Slab","Booster Eligible Units","Booster Payout","Focus Units","Focus Payout","Clearance Payout","Additional Model Payout","Back Support Base Margin","Back Support Payable","Back Support Achievement %","Back Support Eligibility","Last Visit","Days Since Visit","Visit Count","Status"])
+    ws.append(["Retailer Code","Retailer","Town","District","TL","SS","RDS","Zone","Club","Target","MTD Sales","Achievement %","Gap","Required / Day","Stock","Avg / Day","DOS","Top-Up Scheme","Top-Up Slab","Top-Up Units","Top-Up Payout","Focus Units","Focus Payout","Clearance Payout","Additional Model Payout","Back Support Base Margin","Back Support Payable","Back Support Achievement %","Back Support Eligibility","Last Visit","Days Since Visit","Visit Count","Status"])
     for x in perf.get("retailers", []):
         ws.append([x.get("code"),x.get("name"),x.get("town_name"),x.get("district_name"),x.get("tl"),x.get("ss"),x.get("rds"),x.get("zone"),x.get("club"),x.get("target"),x.get("sales"),x.get("achievement_pct"),x.get("gap"),x.get("required_per_day"),x.get("stock"),x.get("avg_daily_sales"),x.get("dos"),x.get("scheme_type"),x.get("scheme_slab"),x.get("scheme_eligible_units"),x.get("scheme_payout"),x.get("focus_scheme_units"),x.get("focus_scheme_payout"),x.get("clearance_scheme_payout"),x.get("additional_scheme_payout"),x.get("back_support_base_margin"),x.get("back_support_payable"),x.get("back_support_achievement_pct"),x.get("back_support_eligibility"),x.get("last_visit"),x.get("days_since_visit"),x.get("visit_count"),x.get("status")])
     finish(ws)
@@ -1233,7 +1233,7 @@ def export_all_data_xlsx(user: dict = Depends(get_dashboard_user)):
 
     for key, title in (("tl","TL Summary"),("ss","SS Summary"),("rds","RDS Summary")):
         ws = wb.create_sheet(title)
-        ws.append(["Name","Retailers","Target","MTD Sales","Achievement %","Gap","Stock","Booster Payout","Focus Payout","Clearance + Additional Payout","Back Support Known","Total Known Payout"])
+        ws.append(["Name","Retailers","Target","MTD Sales","Achievement %","Gap","Stock","Top-Up Payout","Focus Payout","Clearance + Additional Payout","Back Support Known","Total Known Payout"])
         for x in perf.get("hierarchy", {}).get(key, []):
             ws.append([x.get("name"),x.get("retailers"),x.get("target"),x.get("sales"),x.get("achievement_pct"),x.get("gap"),x.get("stock"),x.get("festive_payout"),x.get("focus_payout"),x.get("model_payout"),x.get("back_support_known"),x.get("total_known_payout")])
         finish(ws)
@@ -1425,7 +1425,7 @@ def admin_whatsapp_preview(user_id: int = Query(..., ge=1)):
         *([f"Zero Sales Retailer List: {zero_sales_detail}"] if zero_sales_detail else []),
         "",
         "Provisional Incentive Summary",
-        f"Booster (1-10 Nov): {_format_inr(festive)}",
+        f"Special Top-Up (1-10 Dec): {_format_inr(festive)}",
         f"Focus Model: {_format_inr(focus)}",
         f"Clearance + Additional Model: {_format_inr(models)}",
         f"Back Support (known): {_format_inr(back)}",
@@ -2781,7 +2781,7 @@ def _build_performance_dashboard(user: dict):
                 scheme_response = _vwork_request(
                     client,
                     "GET",
-                    f"{VWORK_LIVE_API_URL}/api/v1/schemes/november-sales",
+                    f"{VWORK_LIVE_API_URL}/api/v1/schemes/december-sales",
                     params=scope,
                     headers=headers,
                 )
@@ -2801,7 +2801,7 @@ def _build_performance_dashboard(user: dict):
         scheme_rows = (scheme_response.json() or {}).get("retailers") or []
         schemes_ok = True
     except Exception as exc:
-        logging.getLogger("uvicorn.error").warning("November scheme sales unavailable: %s", exc)
+        logging.getLogger("uvicorn.error").warning("December scheme sales unavailable: %s", exc)
         scheme_rows, schemes_ok = [], False
 
     live_by_code = {
@@ -2873,14 +2873,14 @@ def _build_performance_dashboard(user: dict):
         target = int(row.get("target_volume") or 0)
         parent = chain_of.get(code)
         if schemes_ok and parent:
-            nov = schemes_nov.for_retailer(row.get("club"), chain_target.get(parent), scheme_by_code.get(parent, {}), today)
+            nov = schemes_dec.for_retailer(row.get("club"), chain_target.get(parent), scheme_by_code.get(parent, {}), today)
             nov["shared"] = {"retailer_code": parent, "retailer_name": (alignment.retailers.get(parent) or [{}])[0].get("retailer_name"),
                              "stores": len(alignment.retailers.get(parent) or []), "counted_here": chain_first.get(parent) == code}
         else:
-            nov = schemes_nov.for_retailer(row.get("club"), row.get("target_value"), scheme_by_code.get(code, {}), today) if schemes_ok else None
+            nov = schemes_dec.for_retailer(row.get("club"), row.get("target_value"), scheme_by_code.get(code, {}), today) if schemes_ok else None
         # Totals take a chain retailer's payout once (on its first store); every store still shows it.
         counted = nov if not (nov and nov.get("shared") and not nov["shared"]["counted_here"]) else {}
-        nb, nf, nbs = (counted or {}).get("booster") or {}, (counted or {}).get("focus") or {}, (counted or {}).get("back_support") or {}
+        nb, nf, nbs = (counted or {}).get("topup") or {}, (counted or {}).get("focus") or {}, (counted or {}).get("back_support") or {}
         gap = max(target - sales, 0)
         ach = round((sales / target) * 100, 1) if target > 0 else 0
         req = round(gap / days_remaining, 1) if target > 0 else 0
@@ -2936,8 +2936,8 @@ def _build_performance_dashboard(user: dict):
             "days_since_visit": days_since,
             "visit_count": int(row.get("visit_count") or 0),
             "status": status,
-            # November 2026: "scheme_*" is the Booster (PO / NPO) scheme.
-            "scheme_type": {"PO": "Club / PO", "NPO": "NPO / Non-Club"}.get(((nov or {}).get("booster") or {}).get("type"), "Unclassified"),
+            # December 2026: "scheme_*" is the Special Top-Up (1-10 Dec, V80 8+512 / S2 8+256, per unit).
+            "scheme_type": "Special Top-Up" if nov else "Unavailable",
             "scheme_slab": nb.get("slab"),
             "scheme_eligible_units": nb.get("units"),
             "scheme_payout": nb.get("payout"),
@@ -3148,10 +3148,10 @@ def _build_performance_dashboard(user: dict):
             "back_support_payable_known": total_back_payable,
         },
         "scheme": {
-            "name": "Retailer schemes - November 2026",
-            "start": schemes_nov.MONTH_START.isoformat(),
-            "end": schemes_nov.MONTH_END.isoformat(),
-            "periods": schemes_nov.periods(today),
+            "name": "Retailer schemes - December 2026",
+            "start": schemes_dec.MONTH_START.isoformat(),
+            "end": schemes_dec.MONTH_END.isoformat(),
+            "periods": schemes_dec.periods(today),
             "available": schemes_ok,
             "provisional": True,
             "eligibility_note": "Provisional sales-based payout. Final payout remains subject to upload, activation, pre-activation, MOP and infiltration conditions.",

@@ -78,13 +78,13 @@ def build(perf, role, name, team_rows=None):
         actions.append({"title": "Back margin unlocks at 90% of value target",
                         "text": ", ".join(f"{c['name']} {round(c['back_support_achievement_pct'])}%" for c in sorted(near, key=lambda c: -c['back_support_achievement_pct'])[:4]) + ": push them over the line."})
 
-    mp = (P.get("model_end") or "2026-11-15")
+    mp = (P.get("model_end") or (((perf.get("scheme") or {}).get("periods") or {}).get("models") or {}).get("end") or "2026-12-15")
     for c in cs[:3]:
         m = _models(c)
         miss = [f for f in FOCUS_SERIES if not m.get(f)]
         if c["sales"] >= 30 and miss:
             actions.append({"title": f"Push {', '.join(miss[:2])} at {c['name']}",
-                            "text": f"Sells {round(c.get('avg_daily_sales') or 0)} a day but none of {' / '.join(miss[:2])}. Focus slabs run till {mp[8:]} Nov."})
+                            "text": f"Sells {round(c.get('avg_daily_sales') or 0)} a day but none of {' / '.join(miss[:2])}. Focus slabs run till {int(mp[8:10])} {('Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec').split()[int(mp[5:7]) - 1]}."})
             break
 
     stale = [c for c in cs if c.get("days_since_visit") is None or c["days_since_visit"] >= 20]
